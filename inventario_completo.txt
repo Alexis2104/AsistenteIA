@@ -1,0 +1,300 @@
+Mini Bomba de Agua Sumergible Vertical, 3-5VDC, 0.18A, 70-120L/H, para Arduino, Color Blanco	50	40.00	https://oxdea.gt/wp-content/uploads/2019/01/MINI-BOMBA-0.18A-VWHA.png
+Mini Bomba de Agua Sumergible Horizontal, 3-5VDC, 0.18A, 70-120L/H, para Arduino, Color Negro	38	30.00	https://oxdea.gt/wp-content/uploads/2019/01/MINI-BOMBA-0.18A-HBK.png
+Shield CNC V3 compatible con Arduino UNO genérico	0	50.00	https://oxdea.gt/wp-content/uploads/2020/06/CNCS.png
+Módulo de Sonido MP3 WTV020-SD-16P para Arduino	8	35.00	https://oxdea.gt/wp-content/uploads/2020/06/MD-WTV020-SD-16PC.png
+Sensor Magnético Efecto Hall 49E para Arduino, KY-035	9	15.00	http://192.241.157.128/wp-content/uploads/2020/06/16482-4.jpg
+Módulo Led Flash Automático de 7 Colores para Arduino, KY-034	58	15.00	https://oxdea.gt/wp-content/uploads/2020/06/KY-034.png
+Placa compatible con Arduino Mega Pro Micro 2560 R3 CH340 Genérico + Cable USB	3	185.00	https://oxdea.gt/wp-content/uploads/2020/06/ARD-MEGA-PRO-MINI-CH340B.png
+Placa compatible con Arduino Nano V3.0 genérico, Mini USB, CH340, 16Mhz, ATMEGA328P + Cable	157	75.00	https://oxdea.gt/wp-content/uploads/2020/06/ARDNANO-MINI-USBA.png
+Protector de Acrílico Transparente compatible con Arduino Uno R3 genérico	54	20.00	https://oxdea.gt/wp-content/uploads/2020/06/CAAR1.png
+Base Acrilico compatible con Arduino genérico	7	25.00	http://192.241.157.128/wp-content/uploads/2020/06/18924-1.jpg
+Shield de Expansión con Borneras compatibles con Arduino Nano	5	30.00	https://oxdea.gt/wp-content/uploads/2020/06/SH-NANO-BR.png
+Placa compatible con Arduino Pro Mini ATMEGA328PU genérico, 5VDC 16MHz	11	75.00	https://oxdea.gt/wp-content/uploads/2020/06/PROMINI0.png
+Shield de Expansión para Arduino Nano I/O	53	30.00	https://oxdea.gt/wp-content/uploads/2020/06/SH-NANOA.png
+Placa genérica compatible con Arduino Lilypad ATMEGA328	6	85.00	https://oxdea.gt/wp-content/uploads/2020/06/ARD-LILYPADD.png
+Hilo Conductor para Arduino Lilypad por Metro	22	5.00	https://oxdea.gt/wp-content/uploads/2020/06/HILO-LILYB.png
+Shield de Aprendizaje Multifuncional compatible con Arduino genérico	13	70.00	https://oxdea.gt/wp-content/uploads/2020/06/SH-APR-MULTA.png
+Joystick Shield compatible con Arduino genérico	10	65.00	https://oxdea.gt/wp-content/uploads/2020/06/SH-JOYSTICKC.png
+Placa de Expansión CNC para Impresora 3D + 4 Controladores de Motor Paso a Paso + placa de desarrollo compatible con Arduino UNO SMD genérico	4	255.00	https://oxdea.gt/wp-content/uploads/2020/08/CNC-1.png
+Placa Wemos TTGO Xi 8F328P-U compatible con Arduino Nano V3.0 Promini genérico	2	85.00	https://oxdea.gt/wp-content/uploads/2020/11/Placa-Wemos-TTGO-Xi-8F328P-U-para-Arduino-Nano-V3.0-Promini.png
+USB Host Shield compatible con Arduino genérico	5	249.00	https://oxdea.gt/wp-content/uploads/2020/11/SH-USB-HOSTB.png
+Placa compatible con Arduino Pro Micro ATmega32U4 – 3-6V/16MHz	15	95.00	https://oxdea.gt/wp-content/uploads/2021/03/PROMICROB.png
+Protector de Acrílico Transparente compatible con Arduino Mega 2560 genérico	75	22.00	https://oxdea.gt/wp-content/uploads/2021/06/CAAR2.png
+Libro en Español En busca de Arduino: Un Viaje por la Electrónica	1	215.00	https://oxdea.gt/wp-content/uploads/2022/03/9781729037690.png
+Libro en Español Sistemas Operativos: Aprende Programando tu Propio Sistema Operativo para Arduino Zero	1	155.00	https://oxdea.gt/wp-content/uploads/2022/03/9781089915164.png
+Kit Brazo Robótico de Acrílico Transparente, 4 DOF + compatible con Arduino UNO SMD genérico+ Shield Joystick, para Armar	7	375.00	https://oxdea.gt/wp-content/uploads/2022/05/BRAZO1.png
+Kit Brazo Robótico de Acrílico Color Negro, 4 DOF + placa compatible con Arduino UNO SMD genérico + Shield Joystick, para Armar	7	375.00	https://oxdea.gt/wp-content/uploads/2022/05/BRAZO.png
+Cable USB a USB Tipo C compatible con Arduino de 30 CM	102	15.00	https://oxdea.gt/wp-content/uploads/2022/12/CAB-USB-TIPO-CA.png
+Kit Intermedio de Aprendizaje Compatible con Arduino UNO R3	9	499.00	https://oxdea.gt/wp-content/uploads/2023/03/KIT-APRARDUINO-INTA.png
+Kit para Aprendizaje compatible con Arduino UNO R3	9	549.00	https://oxdea.gt/wp-content/uploads/2023/03/KIT-APRARDUINOA-1.png
+Placa de desarrollo compatible con Arduino Nano USB 3.0, generico, Tipo C, CH340, 16Mhz, ATMEGA328P, Sin Cable, Sin Soldar	108	85.00	https://oxdea.gt/wp-content/uploads/2023/03/ARDNANO-USB-TIPO-C.png
+Módulo Relé de 1 Canal compatible con Arduino, 5VDC 10A	196	20.00	https://oxdea.gt/wp-content/uploads/2020/08/rele1.png
+Placa compatible con Arduino Nano USB 3.0, generico, Micro USB, CH340, 16Mhz, ATMEGA168P, Sin Cable, Sin Soldar	58	75.00	https://oxdea.gt/wp-content/uploads/2023/06/NANO-MICRO-USB.png
+Placa compatible con Arduino UNO R3 CH340, Genérico SMD, USB Tipo C, Sin Cable, Color Negro	6	100.00	https://oxdea.gt/wp-content/uploads/2023/06/ARD-UNO-R3-SMD-TYPE-C.png
+Kit de Iniciación para Aprendizaje compatible con Arduino UNO R3	30	349.00	https://oxdea.gt/wp-content/uploads/2023/06/KIT-APRARDUINO-INICC.png
+Kit de Iniciación Básico para Aprendizaje Compatible con Arduino UNO R3	84	199.00	https://oxdea.gt/wp-content/uploads/2023/07/KIT-APRARDUINO-INIC-BAS.png
+Kit para Armar de Seguidor Solar Inteligente compatible con Arduino	2	699.00	https://oxdea.gt/wp-content/uploads/2023/08/ZYA0017F.png
+Kit para Armar de Casa con Sistema Inteligente compatible con Arduino	2	1029.00	https://oxdea.gt/wp-content/uploads/2023/08/ZYA0030.png
+Llavero RFID 13.56 MHz para Lector RC522 compatible con Arduino, Color Negro	161	5.00	https://oxdea.gt/wp-content/uploads/2023/09/LLAV-RFID-BK.png
+Kit de Inicio de Arduino, Nivel Principiante	1	1869.00	https://oxdea.gt/wp-content/uploads/2023/11/STARTER-KIT-NIV-PRINA.png
+Paquete de Certificación Arduino: Kit y Examen En Español	1	2089.00	https://oxdea.gt/wp-content/uploads/2023/11/ARDUINO-STARTER-KIT-AKX03020.png
+Arduino Uno Original Rev3	0	368.00	https://oxdea.gt/wp-content/uploads/2023/11/UNO-R3-BOARDB.png
+Placa compatible con Arduino UNO R3 CH340, Genérico SMD + Cable USB	124	100.00	https://oxdea.gt/wp-content/uploads/2023/06/ARD-UNO-R3-SMD.png
+Placa compatible con Arduino UNO R3, Genérico+ Cable USB	88	135.00	https://oxdea.gt/wp-content/uploads/2023/11/UNO-COMP-600x600-1.jpg
+Placa compatible con Arduino UNO R4 Mínima + Cable USB Tipo C	6	250.00	https://oxdea.gt/wp-content/uploads/2023/11/ARD-UNO-R4A.png
+Placa Compatible con Arduino UNO R4 WiFi + Cable USB Tipo C	6	325.00	https://oxdea.gt/wp-content/uploads/2023/11/ARD-UNO-R4.png
+Placa de desarrollo compatible con Arduino IDE Mega 2560 R3 + Cable USB	86	235.00	https://oxdea.gt/wp-content/uploads/2023/11/Mega-3rd-party.jpg
+Kit Brazo Robótico de MDF, 4 DOF + placa compatible Arduino UNO SMD + Shield Joystick, para Armar	1	350.00	https://oxdea.gt/wp-content/uploads/2024/04/KIT-BRAZO-MDFB.png
+Placa compatible con Arduino Mega Genérico 2560 + Pantalla TFT de 3.2” + Shield para Pantalla TFT 3.2”	3	425.00	https://oxdea.gt/wp-content/uploads/2024/04/ARD-MEGA-2560TFTSHIELDB.png
+Shield CNC compatible con Arduino Nano	10	30.00	https://oxdea.gt/wp-content/uploads/2024/06/SH-CNC-ARD-NANOA.png
+Cable USB a Mini USB compatible con Arduino Nano de 1.5 Metros	20	25.00	https://oxdea.gt/wp-content/uploads/2024/07/CAB-USB-MINI-1.5-MT.png
+Sensor Táctil Capacitivo TTP223 compatble con Arduino	13	8.00	https://oxdea.gt/wp-content/uploads/2024/09/SENT-CAP-TTP223.png
+Shield de Expansión Compatible con Arduino Nano I/O, PCB Rojo	19	30.00	https://oxdea.gt/wp-content/uploads/2024/10/SH-NANO-IO-RD.png
+Placa de Expansión de Terminal compatible con Arduino IDE, V2	28	35.00	https://oxdea.gt/wp-content/uploads/2024/10/SH-UNO-V2B.png
+Ojo Robótico 3D con Servos SG90 + placa compatible con Arduino Nano genérico	2	750.00	https://oxdea.gt/wp-content/uploads/2024/12/OJO-ROBOTICOC.png
+Protector de Acrílico Negro compatible con Arduino Uno R3 genérico	13	20.00	https://oxdea.gt/wp-content/uploads/2025/01/PROT-ARDUNOR3-BK.png
+Resistencia 390K ohm 1/2W	32	1.00	http://192.241.157.128/wp-content/uploads/2020/06/18277-4.jpg
+Resistencia 620K ohm 1/2W	32	1.00	http://192.241.157.128/wp-content/uploads/2020/06/18282-4.jpg
+Resistencia 2.2M ohm 1/2W	77	1.00	http://192.241.157.128/wp-content/uploads/2020/06/18289-4.jpg
+Resistencia 30 ohm 1/2W	23	1.00	https://oxdea.gt/wp-content/uploads/2021/02/RESIS.png
+Resistencia 750 ohm 1/2W	7	1.00	http://192.241.157.128/wp-content/uploads/2020/06/18334-4.jpg
+Resistencia 6.8K ohm  1/2W	95	1.00	http://192.241.157.128/wp-content/uploads/2020/06/18976-4.jpg
+Resistencia 200 ohm 1/2W	0	1.00	https://oxdea.gt/wp-content/uploads/2021/02/RESIS.png
+Resistencia 360K 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/03/18428-4.jpg
+Resistencia 680K 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2020/12/RESISTORES.png
+Resistencia 75 ohm 10W	8	5.50	https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png
+Resistencia 6.8 ohm 15W	0	8.00	https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png
+Resistencia 22 ohm 15W	12	8.00	https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png
+Resistencia de Alambre 15 ohm 15W	0	11.00	https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png
+Resistencia 0.2 ohm 10W	8	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png
+Resistencia 9.1 ohm 5W	10	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 1 ohm 10W	21	7.00	https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png
+Resistencia de Alambre 220 ohm 5W	15	5.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 2.2 ohm 15W	6	8.00	https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png
+Resistencia 2.2 ohm 5W	19	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 10 ohm 15W	1	8.00	https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png
+Resistencia 27 ohm 5W	34	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia de Alambre 100 ohm 10W	25	8.00	https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png
+Resistencia 91 ohm 5W	10	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 300 ohm 5W	10	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 5.1 ohm 5W	17	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 5.6 ohm 5W	7	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 6.8 ohm 5W	9	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5WCA.png
+Resistencia 0.5 ohm 5W	0	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 1.2 ohm 5W	10	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5WCA.png
+Resistencia de Cemento 10 ohm 5W	25	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 12 ohm 5W	10	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia de Alambre 0.22 ohm 5W	13	53.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 2.2K 10W	10	7.00	https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png
+Resistencia 10K 5W	23	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 1.5 ohm 10W	10	7.00	https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png
+Resistencia 2.2K 5W	25	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 8.2 ohm 10W	10	7.00	https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png
+Resistencia de Cemento 470 ohm 5W	26	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 2.2 ohm 10W	10	7.00	https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png
+Resistencia 33 ohm 5W	5	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia de Alambre 10 ohm 10W	10	7.00	https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png
+Resistencia 4.7K 5W	0	5.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia de Cemento 47 ohm 5W	16	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia de Alambre 330 ohm 5W	3	5.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 0.82 ohm 5W	10	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 750 ohm 5W	10	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 3.3ohm 10W	10	6.00	https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png
+Resistencia 33ohm 10W	10	7.00	https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png
+Resistencia 2.7 ohm 10W	10	7.00	https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png
+Resistencia 8.2 ohm 5W	15	4.00	https://oxdea.gt/wp-content/uploads/2019/01/RES5W.png
+Resistencia 15 ohm 10W	27	7.00	https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png
+Resistencia 470ohm 10W	8	6.00	https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png
+Resistencia de Alambre 47 ohm 15W	7	11.00	https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png
+Resistencia 33 ohm 15W	22	10.00	https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png
+Resistencia 100 ohm 15W	27	11.00	https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png
+Resistencia 22 ohm 5W	4	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia de Cemento 4.7 ohm 5W	37	5.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 15 ohm 5W	10	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5WCA.png
+Resistencia 12 ohm 5W	8	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png
+Resistencia 39 ohm 5W	28	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png
+Resistencia 18 ohm 5W	10	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5WC.png
+Resistencia 8.2 ohm 5W	24	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5WCA.png
+Resistencia 7.5 ohm 5W	9	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5WC.png
+Resistencia 75 ohm 5W	10	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5WC.png
+Resistencia 700 ohm 5W	9	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 8.2 k 5W	9	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5WCA.png
+Resistencia 0.27 ohm 5W	20	4.00	https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png
+Resistencia 18 ohm 1/2W	30	1.00	http://192.241.157.128/wp-content/uploads/2020/06/18307-4.jpg
+Resistencia 910 ohm 1/2W	43	1.00	http://192.241.157.128/wp-content/uploads/2020/06/18336-4.jpg
+Resistencia 3.6K ohm 1/2W	19	1.00	http://192.241.157.128/wp-content/uploads/2020/06/18238-4.jpg
+Resistencia 36 ohm 1/2W	30	1.00	http://192.241.157.128/wp-content/uploads/2020/06/18313-4.jpg
+Resistencia 7.5K 5W	2	5.00	http://192.241.157.128/wp-content/uploads/2020/06/18501-4.jpg
+Resistencia 56 ohm 5W	2	5.00	http://192.241.157.128/wp-content/uploads/2020/06/18634-4.jpg
+Resistencia 6.8 ohm 5W	2	5.00	http://192.241.157.128/wp-content/uploads/2020/06/18634-4.jpg
+Resistencia 270 ohm 2W	3	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.5 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 8.2K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.51 ohm 2W	1	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 30 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 910K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 3K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 360 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 4.7 ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.91 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 6.2K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 9.1K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 2.4K ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 27K ohm 2W	3	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 5.1K ohm 2W	1	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.56 ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 510 ohm 2W	1	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 7.5 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 3.9 ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 47K ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 2M ohm 2W	4	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 8.2 ohm 2W	1	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 1.2 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 24 ohm 2W	1	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.2 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 220K ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 10K ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 91K ohm 2W	3	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 750 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 6.8 ohm 2W	2	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 1.2M ohm 2W	2	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 30K ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 300K ohm 2W	3	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 820 ohm 2W	3	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 20K ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 51 ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 20 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 150 ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 290K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 2.7 ohm 2W	3	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.47 ohm 2W	4	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 3.6K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 2.4 ohm 2W	4	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 12K ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 430K ohm 2W	4	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 330K ohm 2W	2	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 4.3K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.39 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 390 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 240K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 39K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 6.2 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 1.5K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 620 ohm 2W	4	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.27 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 68K ohm 2W	4	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 36K ohm 2W	4	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.68 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 5.1 ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 91 ohm 2W	4	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.12 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 1.5M ohm 2W	4	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 24K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.15 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 36 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 27 ohm 2W	1	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 200 ohm 2W	1	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.3 ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 68 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 4.3 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 39 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 110 ohm 2W	4	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 62 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 1.8 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 620K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 51K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 2K ohm 2W	1	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 75K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 3 ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 200K ohm 2W	1	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 1.2K ohm 2W	1	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 75 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 82 ohm 2W	4	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 560K ohm 2W	4	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 1M ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 33 ohm 2W	3	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 82K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 56 ohm 2W	3	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.62ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 180K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 3.3K ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 200 ohm 3W	5	3.00	http://192.241.157.128/wp-content/uploads/2020/06/18614-4.jpg
+Resistencia 560 ohm 3W	10	3.00	http://192.241.157.128/wp-content/uploads/2020/06/18620-4.jpg
+Resistencia 6.8 ohm 3W	20	3.00	http://192.241.157.128/wp-content/uploads/2020/06/18634-4.jpg
+Resistencia 2.7K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 1.1K ohm 2W	1	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.24 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 330 ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 7.5K ohm 2W	4	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 56K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 1.8K ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.22 ohm 2W	2	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 180 ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 43K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 43 ohm 2W	4	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 9.1 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 150K ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 750K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.82 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 120K ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 10M ohm 2W	1	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 2.2M ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 5.6K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 470K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.36 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 15 ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 0.75 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 18 ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 100K ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 62K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 2.2K ohm 2W	0	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 33K ohm 2W	5	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Resistencia 2 ohm 2W	2	2.00	https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg
+Capacitor Electrolítico 2200uf 6.3V	81	4.00	CAP-2200UF 6.3V	https://oxdea.gt/wp-content/uploads/2022/01/2200UF-6.3V.png
+Capacitor Electrolítico 1000uf 6.3V	0	3.00	CAP-1000UF 6.3V	https://oxdea.gt/wp-content/uploads/2022/01/1000UF-6.3V.png
+Capacitor Electrolítico 470uf 6.3V	49	3.00	CAP-470UF 6.3V	https://oxdea.gt/wp-content/uploads/2022/01/470UF-6.3V.png
+Capacitor Electrolítico 560uf 6.3V	54	2.00	CAP-560UF 6.3V	https://oxdea.gt/wp-content/uploads/2022/01/560UF-6.3V.png
+Capacitor Electrolítico 1000uf 10V	43	4.00	CAP-1000UF 10V	https://oxdea.gt/wp-content/uploads/2022/01/1000UF-10V.png
+Capacitor Electrolítico 22 uf 10V	4	2.50	22UF 10V	https://oxdea.gt/wp-content/uploads/2022/01/22UF-10V.png
+Capacitor Electrolítico 2200uf 10V	2	3.00	CAP-2200UF 10V	https://oxdea.gt/wp-content/uploads/2022/01/2200UF-10V.png
+Capacitor Electrolítico 33 uf 10V	8	1.50	33UF 10V	https://oxdea.gt/wp-content/uploads/2022/01/33UF-10V.png
+Capacitor Electrolítico 4700uf 10V	6	5.00	CAP-4700UF 10V	https://oxdea.gt/wp-content/uploads/2022/01/4700UF-10V.png
+Capacitor Electrolítico 150uf 16V	0	2.00	CAP-150UF 16V	https://oxdea.gt/wp-content/uploads/2022/01/150UF-16V.png
+Capacitor Electrolítico 500uf 16V	17	5.00	CAP-500UF 16V	https://oxdea.gt/wp-content/uploads/2022/01/500UF-16V.png
+Capacitor Electrolítico 6.8 uf 16V	12	1.50	6.8UF 16V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 15 uf 16V	0	1.50	15UF 16V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 6800uf 16V	12	12.00	CAP-6800UF 16V	https://oxdea.gt/wp-content/uploads/2022/01/6800UF-16V.png
+Capacitor Electrolítico 3.3uf 25V	13	1.50	3.3UF 25V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 6.8 uf 25V	0	1.50	6.8UF 25V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-25V.png
+Capacitor Electrolítico 25 uf 25V	0	2.50	25UF 25V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 1uf 35V	93	1.50	CAP-1UF 35V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 2.2uf 35V	12	1.50	2.2UF 35V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 22uf 35V	45	1.50	CAP-22UF 35V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 220uf 35V	0	3.00	220UF 35V	https://oxdea.gt/wp-content/uploads/2022/01/220UF-35V.png
+Capacitor Electrolítico 3.3uf 35V	12	2.50	3.3UF 35V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 33uf 35V	0	1.50	CAP-33UF 35V	https://oxdea.gt/wp-content/uploads/2022/01/33UF-35V.png
+Capacitor Electrolítico 330uf 35V	34	3.00	CAP-330UF 35V	https://oxdea.gt/wp-content/uploads/2022/01/330UF-35V.png
+Capacitor Electrolítico 3300uf 35V	20	12.00	CAP-3300UF 35V	https://oxdea.gt/wp-content/uploads/2022/01/3300UF-35V.png
+Capacitor Electrolítico 4.7uf 35V	14	1.50	CAP-4.7UF 35V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 47uf 35V	23	1.50	47UF 35V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 6.8 uf 50V	11	1.50	6.8UF 50V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 5 uf 50V	7	2.50	5UF 50V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 30uf 50V	34	4.00	CAP-30UF 50V	https://oxdea.gt/wp-content/uploads/2022/01/30UF-50V.png
+Capacitor Electrolítico 2.2uf 63V	100	2.00	CAP-2.2UF 63V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 22uf 63V	38	2.00	CAP-22UF 63V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 680uf 63V	24	10.00	CAP-680UF 63V	https://oxdea.gt/wp-content/uploads/2022/01/680UF-63V.png
+Capacitor Electrolítico 10uf 100V	12	3.00	CAP-10UF 100V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 6.8 uf 63V	12	2.50	6.8UF 63V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 100uf 100V	20	4.00	CAP-100UF 100V	https://oxdea.gt/wp-content/uploads/2022/01/100UF-100V.png
+Capacitor Electrolítico 2200uf 100V	6	50.00	2200UF 100V	https://oxdea.gt/wp-content/uploads/2019/01/2200UF-80V.png
+Capacitor Electrolítico 3.3uf 100V	6	3.00	3.3UF 100V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 3300uf 100V	0	60.00	CAP-3300UF 100V	https://oxdea.gt/wp-content/uploads/2022/01/3300UF-100V.png
+Capacitor Electrolítico 330uf 100V	28	12.00	CAP-330UF 100V	https://oxdea.gt/wp-content/uploads/2022/01/330UF-100V.png
+Capacitor Electrolítico 4.7 uf 100V	44	3.00	4.7UF 100V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 470uf 100V	25	12.00	CAP-470UF 100V	https://oxdea.gt/wp-content/uploads/2022/01/470UF-100V.png
+Capacitor Electrolítico 3.3uf 160V	10	4.00	3.3UF 160V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 22uf 160V	33	4.00	CAP-22UF 160V	https://oxdea.gt/wp-content/uploads/2022/01/22UF-160V.png
+Capacitor Electrolítico 330uf 160V	11	12.00	CAP-330UF 160V	https://oxdea.gt/wp-content/uploads/2022/01/330UF-160V.png
+Capacitor Electrolítico 33uf 160V	25	4.00	CAP-33UF 160V	https://oxdea.gt/wp-content/uploads/2022/01/33UF-160V.png
+Capacitor Electrolítico 2.2uf 160V	33	3.00	CAP-2.2UF 160V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png
+Capacitor Electrolítico 4.7 uf 160V	29	2.00	CAP-4.7UF 160V	https://oxdea.gt/wp-content/uploads/2022/01/6.8UF-16V.png

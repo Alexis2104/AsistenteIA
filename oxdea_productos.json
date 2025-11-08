@@ -1,0 +1,4276 @@
+{
+  "arduino_bombas": {
+    "mini_bomba_de": {
+      "nombre": "Mini Bomba de Agua Sumergible Vertical, 3-5VDC, 0.18A, 70-120L/H, para Arduino, Color Blanco",
+      "stock": 50,
+      "precio": 40.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2019/01/MINI-BOMBA-0.18A-VWHA.png"
+    },
+    "mini_bomba_de_1": {
+      "nombre": "Mini Bomba de Agua Sumergible Horizontal, 3-5VDC, 0.18A, 70-120L/H, para Arduino, Color Negro",
+      "stock": 38,
+      "precio": 30.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2019/01/MINI-BOMBA-0.18A-HBK.png"
+    }
+  },
+  "arduino_placas": {
+    "shield_cnc_v3": {
+      "nombre": "Shield CNC V3 compatible con Arduino UNO genérico",
+      "stock": 0,
+      "precio": 50.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/CNCS.png"
+    },
+    "mega_pro_micro": {
+      "nombre": "Placa compatible con Arduino Mega Pro Micro 2560 R3 CH340 Genérico + Cable USB",
+      "stock": 3,
+      "precio": 185.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/ARD-MEGA-PRO-MINI-CH340B.png"
+    },
+    "nano": {
+      "nombre": "Placa compatible con Arduino Nano V3.0 genérico, Mini USB, CH340, 16Mhz, ATMEGA328P + Cable",
+      "stock": 157,
+      "precio": 75.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/ARDNANO-MINI-USBA.png"
+    },
+    "uno_r3": {
+      "nombre": "Protector de Acrílico Transparente compatible con Arduino Uno R3 genérico",
+      "stock": 54,
+      "precio": 20.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/CAAR1.png"
+    },
+    "nano_10": {
+      "nombre": "Shield de Expansión con Borneras compatibles con Arduino Nano",
+      "stock": 5,
+      "precio": 30.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/SH-NANO-BR.png"
+    },
+    "mega_2560": {
+      "nombre": "Placa compatible con Arduino Pro Mini ATMEGA328PU genérico, 5VDC 16MHz",
+      "stock": 11,
+      "precio": 75.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/PROMINI0.png"
+    },
+    "nano_12": {
+      "nombre": "Shield de Expansión para Arduino Nano I/O",
+      "stock": 53,
+      "precio": 30.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/SH-NANOA.png"
+    },
+    "mega_2560_13": {
+      "nombre": "Placa genérica compatible con Arduino Lilypad ATMEGA328",
+      "stock": 6,
+      "precio": 85.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/ARD-LILYPADD.png"
+    },
+    "lilypad": {
+      "nombre": "Hilo Conductor para Arduino Lilypad por Metro",
+      "stock": 22,
+      "precio": 5.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/HILO-LILYB.png"
+    },
+    "placa_de_expansión": {
+      "nombre": "Placa de Expansión CNC para Impresora 3D + 4 Controladores de Motor Paso a Paso + placa de desarrollo compatible con Arduino UNO SMD genérico",
+      "stock": 4,
+      "precio": 255.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/08/CNC-1.png"
+    },
+    "nano_18": {
+      "nombre": "Placa Wemos TTGO Xi 8F328P-U compatible con Arduino Nano V3.0 Promini genérico",
+      "stock": 2,
+      "precio": 85.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/11/Placa-Wemos-TTGO-Xi-8F328P-U-para-Arduino-Nano-V3.0-Promini.png"
+    },
+    "mega_pro_micro_20": {
+      "nombre": "Placa compatible con Arduino Pro Micro ATmega32U4 – 3-6V/16MHz",
+      "stock": 15,
+      "precio": 95.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/03/PROMICROB.png"
+    },
+    "mega_2560_21": {
+      "nombre": "Protector de Acrílico Transparente compatible con Arduino Mega 2560 genérico",
+      "stock": 75,
+      "precio": 22.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/CAAR2.png"
+    },
+    "kit_brazo_robótico": {
+      "nombre": "Kit Brazo Robótico de Acrílico Transparente, 4 DOF + compatible con Arduino UNO SMD genérico+ Shield Joystick, para Armar",
+      "stock": 7,
+      "precio": 375.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2022/05/BRAZO1.png"
+    },
+    "kit_brazo_robótico_25": {
+      "nombre": "Kit Brazo Robótico de Acrílico Color Negro, 4 DOF + placa compatible con Arduino UNO SMD genérico + Shield Joystick, para Armar",
+      "stock": 7,
+      "precio": 375.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2022/05/BRAZO.png"
+    },
+    "uno_r3_27": {
+      "nombre": "Kit Intermedio de Aprendizaje Compatible con Arduino UNO R3",
+      "stock": 9,
+      "precio": 499.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/03/KIT-APRARDUINO-INTA.png"
+    },
+    "uno_r3_28": {
+      "nombre": "Kit para Aprendizaje compatible con Arduino UNO R3",
+      "stock": 9,
+      "precio": 549.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/03/KIT-APRARDUINOA-1.png"
+    },
+    "nano_tipo_c": {
+      "nombre": "Placa de desarrollo compatible con Arduino Nano USB 3.0, generico, Tipo C, CH340, 16Mhz, ATMEGA328P, Sin Cable, Sin Soldar",
+      "stock": 108,
+      "precio": 85.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/03/ARDNANO-USB-TIPO-C.png"
+    },
+    "nano_micro_usb": {
+      "nombre": "Placa compatible con Arduino Nano USB 3.0, generico, Micro USB, CH340, 16Mhz, ATMEGA168P, Sin Cable, Sin Soldar",
+      "stock": 58,
+      "precio": 75.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/06/NANO-MICRO-USB.png"
+    },
+    "uno_r3_smd_tipo_c": {
+      "nombre": "Placa compatible con Arduino UNO R3 CH340, Genérico SMD, USB Tipo C, Sin Cable, Color Negro",
+      "stock": 6,
+      "precio": 100.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/06/ARD-UNO-R3-SMD-TYPE-C.png"
+    },
+    "uno_r3_33": {
+      "nombre": "Kit de Iniciación para Aprendizaje compatible con Arduino UNO R3",
+      "stock": 30,
+      "precio": 349.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/06/KIT-APRARDUINO-INICC.png"
+    },
+    "uno_r3_34": {
+      "nombre": "Kit de Iniciación Básico para Aprendizaje Compatible con Arduino UNO R3",
+      "stock": 84,
+      "precio": 199.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/07/KIT-APRARDUINO-INIC-BAS.png"
+    },
+    "arduino_uno_original": {
+      "nombre": "Arduino Uno Original Rev3",
+      "stock": 0,
+      "precio": 368.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/11/UNO-R3-BOARDB.png"
+    },
+    "uno_r3_smd": {
+      "nombre": "Placa compatible con Arduino UNO R3 CH340, Genérico SMD + Cable USB",
+      "stock": 124,
+      "precio": 100.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/06/ARD-UNO-R3-SMD.png"
+    },
+    "uno_r3_42": {
+      "nombre": "Placa compatible con Arduino UNO R3, Genérico+ Cable USB",
+      "stock": 88,
+      "precio": 135.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/11/UNO-COMP-600x600-1.jpg"
+    },
+    "uno_r4_minima": {
+      "nombre": "Placa compatible con Arduino UNO R4 Mínima + Cable USB Tipo C",
+      "stock": 6,
+      "precio": 250.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/11/ARD-UNO-R4A.png"
+    },
+    "uno_r4_wifi": {
+      "nombre": "Placa Compatible con Arduino UNO R4 WiFi + Cable USB Tipo C",
+      "stock": 6,
+      "precio": 325.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/11/ARD-UNO-R4.png"
+    },
+    "kit_brazo_robótico_46": {
+      "nombre": "Kit Brazo Robótico de MDF, 4 DOF + placa compatible Arduino UNO SMD + Shield Joystick, para Armar",
+      "stock": 1,
+      "precio": 350.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2024/04/KIT-BRAZO-MDFB.png"
+    },
+    "mega_con_tft": {
+      "nombre": "Placa compatible con Arduino Mega Genérico 2560 + Pantalla TFT de 3.2” + Shield para Pantalla TFT 3.2”",
+      "stock": 3,
+      "precio": 425.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2024/04/ARD-MEGA-2560TFTSHIELDB.png"
+    },
+    "nano_48": {
+      "nombre": "Shield CNC compatible con Arduino Nano",
+      "stock": 10,
+      "precio": 30.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2024/06/SH-CNC-ARD-NANOA.png"
+    },
+    "nano_49": {
+      "nombre": "Cable USB a Mini USB compatible con Arduino Nano de 1.5 Metros",
+      "stock": 20,
+      "precio": 25.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2024/07/CAB-USB-MINI-1.5-MT.png"
+    },
+    "nano_51": {
+      "nombre": "Shield de Expansión Compatible con Arduino Nano I/O, PCB Rojo",
+      "stock": 19,
+      "precio": 30.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2024/10/SH-NANO-IO-RD.png"
+    },
+    "nano_53": {
+      "nombre": "Ojo Robótico 3D con Servos SG90 + placa compatible con Arduino Nano genérico",
+      "stock": 2,
+      "precio": 750.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2024/12/OJO-ROBOTICOC.png"
+    },
+    "uno_r3_54": {
+      "nombre": "Protector de Acrílico Negro compatible con Arduino Uno R3 genérico",
+      "stock": 13,
+      "precio": 20.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2025/01/PROT-ARDUNOR3-BK.png"
+    },
+    "pantalla_oled_64x48": {
+      "nombre": "Pantalla Oled 64x48 0.66\" I2C para Wemos D1 Mini ESP32",
+      "stock": 10,
+      "precio": 50.0,
+      "img": "PTL-OLED 0.66 WEMOS"
+    }
+  },
+  "arduino_modulos": {
+    "módulo_de_sonido": {
+      "nombre": "Módulo de Sonido MP3 WTV020-SD-16P para Arduino",
+      "stock": 8,
+      "precio": 35.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/MD-WTV020-SD-16PC.png"
+    },
+    "módulo_led_flash": {
+      "nombre": "Módulo Led Flash Automático de 7 Colores para Arduino, KY-034",
+      "stock": 58,
+      "precio": 15.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/KY-034.png"
+    },
+    "módulo_relé_de": {
+      "nombre": "Módulo Relé de 1 Canal compatible con Arduino, 5VDC 10A",
+      "stock": 196,
+      "precio": 20.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/08/rele1.png"
+    },
+    "módulo_led_rgb": {
+      "nombre": "Módulo Led RGB  KY-016",
+      "stock": 51,
+      "precio": 15.0,
+      "img": "KY-016"
+    },
+    "módulo_matriz_led": {
+      "nombre": "Módulo Matriz Led 8X8 MAX7219 SPI 1 Pantalla, Color Rojo",
+      "stock": 46,
+      "precio": 45.0,
+      "img": "MD-MTMAX72191P"
+    },
+    "módulo_led_rgb_547": {
+      "nombre": "Módulo Led RGB SMD, KY-009",
+      "stock": 133,
+      "precio": 15.0,
+      "img": "KY-009"
+    },
+    "módulo_de_led": {
+      "nombre": "Módulo de Led Bicolor Rojo y Verde, KY-011",
+      "stock": 10,
+      "precio": 15.0,
+      "img": "KY-011"
+    },
+    "módulo_led_flash_549": {
+      "nombre": "Módulo Led Flash Automático de 7 Colores para Arduino, KY-034",
+      "stock": 58,
+      "precio": 15.0,
+      "img": "KY-034"
+    },
+    "módulo_led_bicolor": {
+      "nombre": "Módulo LED Bicolor Rojo y Verde, 3mm, KY-029",
+      "stock": 8,
+      "precio": 15.0,
+      "img": "KY-029"
+    },
+    "módulo_semáforo_tres": {
+      "nombre": "Módulo Semáforo Tres LED de Colores",
+      "stock": 97,
+      "precio": 17.0,
+      "img": "MD-SEMAFORO"
+    },
+    "módulo_matriz_led_560": {
+      "nombre": "Módulo Matriz Led 32X8 MAX7219 SPI, Color Rojo",
+      "stock": 8,
+      "precio": 125.0,
+      "img": "MD-MAX7219RD4"
+    },
+    "módulo_matriz_led_565": {
+      "nombre": "Módulo Matriz Led 32X8 MAX7219 SPI, Color Verde",
+      "stock": 6,
+      "precio": 135.0,
+      "img": "MD-MAX7219VR4"
+    },
+    "módulo_matriz_led_568": {
+      "nombre": "Módulo Matriz Led 32X8 MAX7219 SPI, Color Azul",
+      "stock": 13,
+      "precio": 135.0,
+      "img": "MD-MAX7219BLX4"
+    },
+    "módulo_de_pantalla": {
+      "nombre": "Módulo de Pantalla Reloj Electrónico Digital LED Musical EC1515B DS1302 5V",
+      "stock": 2,
+      "precio": 207.0,
+      "img": "EC1515B#20747"
+    },
+    "módulo_de_matriz": {
+      "nombre": "Módulo de Matriz LED RGB 8x8 para Raspberry Pi",
+      "stock": 5,
+      "precio": 190.0,
+      "img": "MD-MATRIZ 8X8 RP"
+    },
+    "módulo_de_6": {
+      "nombre": "Módulo de 6 Led 5730, 1.8W 12VDC con Encapsulado, Color Verde",
+      "stock": 1,
+      "precio": 8.0,
+      "img": "MD-LED5730GR"
+    },
+    "módulo_de_6_619": {
+      "nombre": "Módulo de 6 Led 5730, 1.8W 12VDC con Encapsulado, Color Amarillo",
+      "stock": 0,
+      "precio": 8.0,
+      "img": "MD-LED5730YE"
+    },
+    "módulo_de_6_620": {
+      "nombre": "Módulo de 6 Led 5730, 1.8W 12VDC con Encapsulado, Color Rojo",
+      "stock": 24,
+      "precio": 8.0,
+      "img": "MD-LED5730RD"
+    },
+    "módulo_de_6_621": {
+      "nombre": "Módulo de 6 Led 5730, 1.8W 12VDC con Encapsulado, Color Azul",
+      "stock": 1,
+      "precio": 8.0,
+      "img": "MD-LED5730BL"
+    },
+    "módulo_de_3": {
+      "nombre": "Módulo de 3 Led 2835, 1.5W 12VDC, Color Amarillo",
+      "stock": 9,
+      "precio": 6.0,
+      "img": "MD-LED2835YE"
+    },
+    "módulo_de_3_623": {
+      "nombre": "Módulo de 3 Led 2835, 1.5W 12VDC, Color Azul",
+      "stock": 31,
+      "precio": 6.0,
+      "img": "MD-LED2835BL"
+    },
+    "módulo_de_3_624": {
+      "nombre": "Módulo de 3 Led 2835, 1.5W 12VDC, Color Verde",
+      "stock": 5,
+      "precio": 6.0,
+      "img": "MD-LED2835GR"
+    },
+    "módulo_de_3_625": {
+      "nombre": "Módulo de 3 Led 2835, 1.5W 12VDC, Color Rosado",
+      "stock": 9,
+      "precio": 7.0,
+      "img": "MD-LED2835PK"
+    },
+    "módulo_de_3_626": {
+      "nombre": "Módulo de 3 Led 2835, 1.5W 12VDC, Color Blanco",
+      "stock": 23,
+      "precio": 7.0,
+      "img": "MD-LED2835WH"
+    },
+    "módulo_de_3_627": {
+      "nombre": "Módulo de 3 Led Impermeable 2835, 1.5W 12VDC, Color Rojo",
+      "stock": 18,
+      "precio": 5.0,
+      "img": "MD-LED2835RD IMP"
+    },
+    "módulo_de_3_628": {
+      "nombre": "Módulo de 3 Led Impermeable 2835, 1.5W 12VDC, Color Azul",
+      "stock": 39,
+      "precio": 5.0,
+      "img": "MD-LED2835BL IMP"
+    },
+    "módulo_de_3_629": {
+      "nombre": "Módulo de 3 Led Impermeable 2835, 1.5W 12VDC, Color Amarillo",
+      "stock": 42,
+      "precio": 5.0,
+      "img": "MD-LED2835YE IMP"
+    },
+    "módulo_de_3_630": {
+      "nombre": "Módulo de 3 Led Impermeable 2835, 1.5W 12VDC, Color Verde",
+      "stock": 42,
+      "precio": 5.0,
+      "img": "MD-LED2835GR IMP"
+    },
+    "módulo_de_3_631": {
+      "nombre": "Módulo de 3 Led Impermeable 2835, 1.5W 12VDC, Color Blanco",
+      "stock": 36,
+      "precio": 7.0,
+      "img": "MD-LED2835WH IMP"
+    },
+    "módulo_matriz_led_654": {
+      "nombre": "Módulo Matriz Led 32X16 MAX7219 SPI, Color Rojo",
+      "stock": 3,
+      "precio": 225.0,
+      "img": "MD-MAX7219RD8"
+    }
+  },
+  "arduino_sensores": {
+    "sensor_magnético_efecto": {
+      "nombre": "Sensor Magnético Efecto Hall 49E para Arduino, KY-035",
+      "stock": 9,
+      "precio": 15.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/16482-4.jpg"
+    },
+    "sensor_táctil_capacitivo": {
+      "nombre": "Sensor Táctil Capacitivo TTP223 compatble con Arduino",
+      "stock": 13,
+      "precio": 8.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2024/09/SENT-CAP-TTP223.png"
+    },
+    "sensor_digital_de": {
+      "nombre": "Sensor Digital de Tacto V2.0",
+      "stock": 0,
+      "precio": 30.0,
+      "img": "SEN-TOUCH V2.0"
+    },
+    "sensor_magnético_digital": {
+      "nombre": "Sensor Magnético Digital (Efecto Hall), KY-003",
+      "stock": 0,
+      "precio": 15.0,
+      "img": "KY-003"
+    },
+    "sensor_fotorresistor_ky018": {
+      "nombre": "Sensor Fotorresistor, KY-018",
+      "stock": 48,
+      "precio": 15.0,
+      "img": "KY-018"
+    },
+    "sensor_de_impacto": {
+      "nombre": "Sensor de Impacto, KY-031",
+      "stock": 18,
+      "precio": 15.0,
+      "img": "KY-031"
+    },
+    "sensor_de_detección": {
+      "nombre": "Sensor de Detección de Sonido, KY-038",
+      "stock": 16,
+      "precio": 20.0,
+      "img": "KY-038"
+    },
+    "sensor_detector_de": {
+      "nombre": "Sensor Detector de Monóxido de Carbono y Gas Inflamable MQ-9",
+      "stock": 7,
+      "precio": 40.0,
+      "img": "MQ-9"
+    },
+    "sensor_detector_de_350": {
+      "nombre": "Sensor Detector de Gas Natural y Deteccion de Gas de Carbono MQ-5",
+      "stock": 13,
+      "precio": 40.0,
+      "img": "MQ-5"
+    },
+    "sensor_detector_de_351": {
+      "nombre": "Sensor Detector de Gas Isobutano y Propano MQ-6",
+      "stock": 92,
+      "precio": 38.0,
+      "img": "MQ-6"
+    },
+    "sensor_detector_de_352": {
+      "nombre": "Sensor Detector de Gas Metano MQ-4",
+      "stock": 14,
+      "precio": 40.0,
+      "img": "MQ-4"
+    },
+    "sensor_detector_de_353": {
+      "nombre": "Sensor Detector de Calidad de Aire MQ-135",
+      "stock": 0,
+      "precio": 40.0,
+      "img": "MQ-135"
+    },
+    "sensor_detector_de_354": {
+      "nombre": "Sensor Detector de Hidrogeno MQ-8",
+      "stock": 0,
+      "precio": 40.0,
+      "img": "MQ-8"
+    },
+    "sensor_de_pulsaciones": {
+      "nombre": "Sensor de Pulsaciones Cardiacas",
+      "stock": 52,
+      "precio": 49.0,
+      "img": "SEN-PULS CAR"
+    },
+    "sensor_de_temperatura": {
+      "nombre": "Sensor de Temperatura Digital, KY-028",
+      "stock": 15,
+      "precio": 20.0,
+      "img": "KY-028"
+    },
+    "sensor_detector_de_357": {
+      "nombre": "Sensor Detector de Gas, Combustible y Humo MQ-2",
+      "stock": 4,
+      "precio": 35.0,
+      "img": "MQ-2"
+    },
+    "sensor_interruptor_magnético": {
+      "nombre": "Sensor Interruptor Magnético Read Switch, KY-021",
+      "stock": 34,
+      "precio": 15.0,
+      "img": "KY-021"
+    },
+    "sensor_interruptor_magnético_359": {
+      "nombre": "Sensor Interruptor Magnético Reed Switch, KY-025",
+      "stock": 123,
+      "precio": 20.0,
+      "img": "KY-025"
+    },
+    "sensor_de_temperatura_360": {
+      "nombre": "Sensor De Temperatura Analógico , KY-013",
+      "stock": 35,
+      "precio": 15.0,
+      "img": "KY-013"
+    },
+    "sensor_detector_de_361": {
+      "nombre": "Sensor Detector de Colores TCS230",
+      "stock": 72,
+      "precio": 72.0,
+      "img": "SEN-TCS230"
+    },
+    "sensor_de_vibración": {
+      "nombre": "Sensor de Vibración, KY-002",
+      "stock": 18,
+      "precio": 15.0,
+      "img": "KY-002"
+    },
+    "sensor_optico_reflectivo": {
+      "nombre": "Sensor Optico Reflectivo QRD1114",
+      "stock": 22,
+      "precio": 20.0,
+      "img": "SEN-QRD1114"
+    },
+    "sensor_de_humedad": {
+      "nombre": "Sensor de Humedad del Suelo YL38 y YL69",
+      "stock": 18,
+      "precio": 25.0,
+      "img": "SEN-YL38/YL69"
+    },
+    "sensor_de_ritmo": {
+      "nombre": "Sensor de Ritmo Cariaco, KY-039",
+      "stock": 9,
+      "precio": 15.0,
+      "img": "KY-039"
+    },
+    "sensor_de_campo": {
+      "nombre": "Sensor de Campo Magnético Lineal, KY-024",
+      "stock": 20,
+      "precio": 20.0,
+      "img": "KY-024"
+    },
+    "sensor_táctil_de": {
+      "nombre": "Sensor Táctil de Metal , KY-036",
+      "stock": 26,
+      "precio": 20.0,
+      "img": "KY-036"
+    },
+    "módulo_sensor_de": {
+      "nombre": "Módulo Sensor de Temperatura y Humedad DHT11",
+      "stock": 98,
+      "precio": 30.0,
+      "img": "MD-DHT11"
+    },
+    "sensor_óptico_de": {
+      "nombre": "Sensor Óptico de Reflexión CNY70",
+      "stock": 211,
+      "precio": 12.0,
+      "img": "SEN-CNY70"
+    },
+    "sensor_magnético_efecto_371": {
+      "nombre": "Sensor Magnético Efecto Hall 49E para Arduino, KY-035",
+      "stock": 9,
+      "precio": 15.0,
+      "img": "KY-035"
+    },
+    "sensor_fotoeléctrico_tipo": {
+      "nombre": "Sensor Fotoeléctrico Tipo U  KY-010",
+      "stock": 55,
+      "precio": 15.0,
+      "img": "KY-010"
+    },
+    "módulo_sensor_de_373": {
+      "nombre": "Módulo Sensor de Temperatura Digital DS18B20, KY-001",
+      "stock": 30,
+      "precio": 15.0,
+      "img": "KY-001"
+    },
+    "sensor_interruptor_de": {
+      "nombre": "Sensor Interruptor de Mercurio, KY-017",
+      "stock": 11,
+      "precio": 15.0,
+      "img": "KY-017"
+    },
+    "sensor_interruptor_de_375": {
+      "nombre": "Sensor Interruptor de Inclinación  KY-020",
+      "stock": 5,
+      "precio": 15.0,
+      "img": "KY-020"
+    },
+    "sensor_infrarrojo_de": {
+      "nombre": "Sensor Infrarrojo de Movimiento PIR HC-SR501",
+      "stock": 212,
+      "precio": 30.0,
+      "img": "PIR HC-SR501"
+    },
+    "sensor_de_temperatura_377": {
+      "nombre": "Sensor de Temperatura Analógico LM35DZ, TO-92",
+      "stock": 244,
+      "precio": 28.0,
+      "img": "SEN-LM35"
+    },
+    "sensor_ultrasónico_hcsr04": {
+      "nombre": "Sensor Ultrasónico HC-SR04",
+      "stock": 259,
+      "precio": 30.0,
+      "img": "HC-SR04"
+    },
+    "sensor_magic_light": {
+      "nombre": "Sensor Magic Light Cup KY-027",
+      "stock": 14,
+      "precio": 15.0,
+      "img": "KY-027"
+    },
+    "soporte_para_sensor": {
+      "nombre": "Soporte para Sensor Ultrasónico HC-SR04, Color Azul",
+      "stock": 5,
+      "precio": 15.0,
+      "img": "SOP-ULTBL"
+    },
+    "soporte_para_sensor_381": {
+      "nombre": "Soporte para Sensor Ultrasónico HC-SR04, Color Rojo",
+      "stock": 4,
+      "precio": 15.0,
+      "img": "SOP-ULTRD"
+    },
+    "sensor_de_presión": {
+      "nombre": "Sensor de Presión Barométrica Digital BMP180",
+      "stock": 1,
+      "precio": 25.0,
+      "img": "SEN-BMP180"
+    },
+    "sensor_detector_de_383": {
+      "nombre": "Sensor Detector de Alcohol MQ-3",
+      "stock": 12,
+      "precio": 39.0,
+      "img": "MQ-3"
+    },
+    "sensor_detector_de_384": {
+      "nombre": "Sensor Detector de Monóxido de Carbono MQ-7",
+      "stock": 13,
+      "precio": 40.0,
+      "img": "MQ-7"
+    },
+    "sensor_digital_de_385": {
+      "nombre": "Sensor Digital de Tacto TTP223B",
+      "stock": 194,
+      "precio": 15.0,
+      "img": "SN-TTP223B"
+    },
+    "sensor_de_nivel": {
+      "nombre": "Sensor de Nivel de Agua",
+      "stock": 0,
+      "precio": 15.0,
+      "img": "SEN-NVAGUA"
+    },
+    "sensor_infrarrojo_bfd1000": {
+      "nombre": "Sensor Infrarrojo BFD-1000, 5 Canales Digital",
+      "stock": 4,
+      "precio": 80.0,
+      "img": "BFD-1000"
+    },
+    "sensor_de_reconocimiento": {
+      "nombre": "Sensor de Reconocimiento de Huella Dactilar Digital AS608",
+      "stock": 6,
+      "precio": 199.0,
+      "img": "SEN-AS608"
+    },
+    "sensor_detector_de_389": {
+      "nombre": "Sensor Detector de Gotas de Lluvia",
+      "stock": 19,
+      "precio": 25.0,
+      "img": "SN-LLUVIA"
+    },
+    "sensor_de_vibración_390": {
+      "nombre": "Sensor de Vibración de Cerámica Analógica",
+      "stock": 32,
+      "precio": 23.0,
+      "img": "SEN-VIBR CER"
+    },
+    "detector_de_metales": {
+      "nombre": "Detector de Metales DC 3-5V Placa de Sensor sin Contacto + Caja de Soporte de Bateria 3xAA para Armar",
+      "stock": 1,
+      "precio": 85.0,
+      "img": "METALES#20479"
+    },
+    "sensor_de_corriente": {
+      "nombre": "Sensor de Corriente AC no Invasivo SCT-013-30",
+      "stock": 1,
+      "precio": 110.0,
+      "img": "SCT-013-30"
+    },
+    "sensor_interruptor_de_393": {
+      "nombre": "Sensor Interruptor de Vibración",
+      "stock": 1,
+      "precio": 9.0,
+      "img": "SEN-VIBR"
+    },
+    "sensor_de_humedad_394": {
+      "nombre": "Sensor de Humedad de Suelo-Higrómetro para Sistema de Riego Automático con Pantalla Digital 12VDC, HX-M214",
+      "stock": 11,
+      "precio": 115.0,
+      "img": "XH-M214"
+    },
+    "sensor_de_proximidad": {
+      "nombre": "Sensor de Proximidad Inductivo de Detección NPN 6-36VDC, LJ12A3-4-Z/BX",
+      "stock": 0,
+      "precio": 60.0,
+      "img": "SEN-LJ12A3-4-Z/BX"
+    },
+    "sensor_de_proximidad_396": {
+      "nombre": "Sensor de Proximidad Fotoeléctrico Infrarrojo Ajustable 3-80 cm, E18-D80NK",
+      "stock": 12,
+      "precio": 70.0,
+      "img": "E18-D80NK"
+    },
+    "sensor_de_temperatura_397": {
+      "nombre": "Sensor de Temperatura y Humedad AHT10",
+      "stock": 39,
+      "precio": 39.0,
+      "img": "SEN-AHT10"
+    },
+    "sensor_receptor_infrarrojo": {
+      "nombre": "Sensor Receptor Infrarrojo Universal VS1838B",
+      "stock": 1,
+      "precio": 6.0,
+      "img": "SEN-VS1838B"
+    },
+    "sensor_detector_de_399": {
+      "nombre": "Sensor Detector de Calidad de Aire, H8300B",
+      "stock": 3,
+      "precio": 255.0,
+      "img": "SEN-H8300B"
+    },
+    "sensor_detector_de_400": {
+      "nombre": "Sensor Detector de Polvo Óptico y Partículas de Humo GP2Y1014AU",
+      "stock": 7,
+      "precio": 105.0,
+      "img": "GP2Y1014AU"
+    },
+    "sensor_ultrasónico_impermeable": {
+      "nombre": "Sensor Ultrasónico Impermeable JSN-SR04T",
+      "stock": 0,
+      "precio": 95.0,
+      "img": "JSN-SR04T"
+    },
+    "sensor_de_distancia": {
+      "nombre": "Sensor de Distancia de Evasión de Obstáculos",
+      "stock": 23,
+      "precio": 18.0,
+      "img": "IROBS-FC-51"
+    },
+    "sensor_de_flujo": {
+      "nombre": "Sensor de Flujo de Agua 1/2\" (MAR) YF-S201 Caudalímetro G1/2 1-30L/min",
+      "stock": 15,
+      "precio": 70.0,
+      "img": "YF-S201"
+    },
+    "sensor_flotador_interruptor": {
+      "nombre": "Sensor Flotador Interruptor de Nivel de Agua Vertical, P45",
+      "stock": 12,
+      "precio": 30.0,
+      "img": "SENS-FLOT P45"
+    },
+    "sensor_de_detección_405": {
+      "nombre": "Sensor de Detección de Sonido",
+      "stock": 58,
+      "precio": 22.0,
+      "img": "SENS-SONIDO"
+    },
+    "sensor_piezoeléctrico_35": {
+      "nombre": "Sensor Piezoeléctrico 35 MM",
+      "stock": 89,
+      "precio": 8.0,
+      "img": "PIEZO-35MM"
+    },
+    "sensor_magnético_para": {
+      "nombre": "Sensor Magnético para Puertas y Ventanas, Normalmente Abierto, MC-38A",
+      "stock": 33,
+      "precio": 20.0,
+      "img": "SEN-MC-38A NA"
+    },
+    "módulo_sensor_de_408": {
+      "nombre": "Módulo Sensor de Color TCS230 TCS3200, GY-31",
+      "stock": 44,
+      "precio": 99.0,
+      "img": "SEN-TCS230 TCS3200 GY-31"
+    },
+    "sensor_de_medición": {
+      "nombre": "Sensor de Medición de Angulo por Inducción Magnética de 12 Bits, AS5600",
+      "stock": 7,
+      "precio": 70.0,
+      "img": "SEN-AS5600"
+    },
+    "sensor_de_pulso": {
+      "nombre": "Sensor de Pulso Cardiaco MAX30100",
+      "stock": 47,
+      "precio": 50.0,
+      "img": "SEN-MAX30100"
+    },
+    "sensor_de_presión_411": {
+      "nombre": "Sensor de Presión Barométrica y Temperatura BMP280",
+      "stock": 19,
+      "precio": 25.0,
+      "img": "SEN-BMP280"
+    },
+    "sensor_nivel_líquidos": {
+      "nombre": "Sensor Nivel Líquidos XKC-Y25-V 5-24VDC",
+      "stock": 7,
+      "precio": 100.0,
+      "img": "SEN-XKC-Y25-V"
+    },
+    "sensor_digital_de_413": {
+      "nombre": "Sensor Digital de Intensidad Óptica de Iluminación, GY-30 B H1750FVI",
+      "stock": 60,
+      "precio": 25.0,
+      "img": "SEN-GY-30 B H1750FVI"
+    },
+    "sensor_de_flujo_414": {
+      "nombre": "Sensor de Flujo de Agua YF-S401 Caudalímetro 0.3-6L/min",
+      "stock": 1,
+      "precio": 65.0,
+      "img": "SEN-YF-S401"
+    },
+    "sensor_de_humedad_415": {
+      "nombre": "Sensor de Humedad de Suelo Capacitivo V2.0",
+      "stock": 0,
+      "precio": 50.0,
+      "img": "SEN-SUELOV2.0"
+    },
+    "sensor_de_corriente_417": {
+      "nombre": "Sensor de Corriente AC no Invasivo SCT-013-100",
+      "stock": 4,
+      "precio": 150.0,
+      "img": "SCT-013-100"
+    },
+    "sensor_de_temperatura_418": {
+      "nombre": "Sensor de Temperatura y Humedad para Interiores, Compatible con Alexa y Google Assistant",
+      "stock": 3,
+      "precio": 275.0,
+      "img": "MIR-TE200-WF"
+    },
+    "módulo_sensor_de_419": {
+      "nombre": "Módulo Sensor de Temperatura y Humedad DHT22",
+      "stock": 100,
+      "precio": 55.0,
+      "img": "MD-DHT22"
+    },
+    "sensor_táctil_capacitivo_420": {
+      "nombre": "Sensor Táctil Capacitivo Tipo Botón TTP223",
+      "stock": 66,
+      "precio": 10.0,
+      "img": "MDTB-TTP223"
+    },
+    "sensor_medidor_de": {
+      "nombre": "Sensor Medidor de Distancia Laser I2C 940nm ToF, VL53L0X",
+      "stock": 48,
+      "precio": 50.0,
+      "img": "SEN-VL53L0X"
+    },
+    "sensor_de_detección_422": {
+      "nombre": "Sensor de Detección de Sonido, KY-037",
+      "stock": 94,
+      "precio": 23.0,
+      "img": "KY-037"
+    },
+    "sensor_de_velocidad": {
+      "nombre": "Sensor de Velocidad F249 Tipo Herradura, KLH-512",
+      "stock": 18,
+      "precio": 25.0,
+      "img": "SEN-VELF249"
+    },
+    "sensor_de_proximidad_424": {
+      "nombre": "Sensor de Proximidad Inductivo Tipo Efecto Hall NPN 6-36VDC, NJK-5002C",
+      "stock": 8,
+      "precio": 75.0,
+      "img": "SEN-NJK-5002C"
+    },
+    "sensor_de_temperatura_425": {
+      "nombre": "Sensor de Temperatura Digital DS18B20",
+      "stock": 57,
+      "precio": 20.0,
+      "img": "SN-DS18B20"
+    },
+    "sensor_de_interrupción": {
+      "nombre": "Sensor de Interrupción a Corta Distancia 36W, 3A",
+      "stock": 3,
+      "precio": 45.0,
+      "img": "SEN-INT 36W 3A"
+    },
+    "detector_de_gases": {
+      "nombre": "Detector de Gases con Sensor Integrado de Temperatura y Humedad, BSIDE X4A",
+      "stock": 0,
+      "precio": 380.0,
+      "img": "BSIDE X4A"
+    },
+    "sensor_de_temperatura_428": {
+      "nombre": "Sensor de Temperatura y Humedad Digital I2C, AM2320",
+      "stock": 3,
+      "precio": 40.0,
+      "img": "SEN-AM2320"
+    },
+    "sensor_de_humedad_429": {
+      "nombre": "Sensor de Humedad Relativa y Temperatura DHT21 (AM2301)",
+      "stock": 42,
+      "precio": 75.0,
+      "img": "DHT21 (AM2301)"
+    },
+    "sensor_magnético_inalámbrico": {
+      "nombre": "Sensor Magnético Inalámbrico para Puertas y Ventanas 433 MHz",
+      "stock": 23,
+      "precio": 60.0,
+      "img": "SEN-VTN 433MHZ"
+    },
+    "sensor_de_turbidez": {
+      "nombre": "Sensor de Turbidez + Módulo Acondicionador",
+      "stock": 3,
+      "precio": 185.0,
+      "img": "SEN-TURBIDEZ"
+    },
+    "sensor_de_fuerza": {
+      "nombre": "Sensor de Fuerza Resistivo FSR-400",
+      "stock": 7,
+      "precio": 40.0,
+      "img": "FSR-400"
+    },
+    "sensor_magnético_para_435": {
+      "nombre": "Sensor Magnético para Puertas y Ventanas, Normalmente Cerrado, MC-38",
+      "stock": 71,
+      "precio": 20.0,
+      "img": "SEN-MC-38 NC"
+    },
+    "sensor_capacitivo_táctil": {
+      "nombre": "Sensor Capacitivo Táctil MPR121",
+      "stock": 2,
+      "precio": 35.0,
+      "img": "SEN-MPR121"
+    },
+    "sensor_flex_22": {
+      "nombre": "Sensor Flex 2.2”",
+      "stock": 0,
+      "precio": 99.0,
+      "img": "SEN-FLEX2.2"
+    },
+    "sensor_de_distancia_438": {
+      "nombre": "Sensor de Distancia Óptico, VL6180X",
+      "stock": 5,
+      "precio": 60.0,
+      "img": "SEN-VL6180X"
+    },
+    "sensor_de_dióxido": {
+      "nombre": "Sensor de Dióxido de Carbono, Calidad de Aire, Temperatura y Humedad, ENS160+AHT21",
+      "stock": 5,
+      "precio": 135.0,
+      "img": "SEN-ENS160+AHT21"
+    },
+    "sensor_de_humedad_440": {
+      "nombre": "Sensor de Humedad de Suelo-Higrómetro Anticorrosivo HD-38",
+      "stock": 37,
+      "precio": 75.0,
+      "img": "SEN-HD-38"
+    },
+    "sensor_de_movimiento": {
+      "nombre": "Sensor de Movimiento Pasivo Infrarrojo Inalámbrico para Sistemas de Seguridad, Honeywell Home 5800PIR",
+      "stock": 0,
+      "precio": 80.0,
+      "img": "5800PIR"
+    },
+    "módulo_sensor_de_442": {
+      "nombre": "Módulo Sensor de Temperatura Analógico LM35",
+      "stock": 5,
+      "precio": 35.0,
+      "img": "MD-LM35"
+    },
+    "sensor_de_monitoreo": {
+      "nombre": "Sensor de Monitoreo de Corriente Bidireccional, INA219",
+      "stock": 91,
+      "precio": 20.0,
+      "img": "SEN-INA219"
+    },
+    "sensor_de_movimiento_444": {
+      "nombre": "Sensor de Movimiento de Microondas, Efecto Doppler, 10.25GHz, HB100",
+      "stock": 9,
+      "precio": 45.0,
+      "img": "SEN-HB100"
+    },
+    "celda_de_carga": {
+      "nombre": "Celda de Carga 20KG + Sensor de Pesaje HX711",
+      "stock": 36,
+      "precio": 90.0,
+      "img": "CEL-20KG+HX711"
+    },
+    "sensor_de_color": {
+      "nombre": "Sensor de Color, Gestos y RGB, GY-9960",
+      "stock": 0,
+      "precio": 65.0,
+      "img": "GY-9960"
+    },
+    "módulo_max6675_sensor": {
+      "nombre": "Módulo MAX6675 + Sensor Termopar Tipo K",
+      "stock": 1,
+      "precio": 70.0,
+      "img": "MD-MAX6675+TERM"
+    },
+    "sensor_infrarrojo_sharp": {
+      "nombre": "Sensor Infrarrojo Sharp de 10-80 CM, GP2Y0A21YK0F",
+      "stock": 10,
+      "precio": 70.0,
+      "img": "SEN-GP2Y0A21YK0F"
+    },
+    "sensor_detector_de_449": {
+      "nombre": "Sensor Detector de Obstáculos, KY-032",
+      "stock": 32,
+      "precio": 30.0,
+      "img": "KY-032"
+    },
+    "sensor_para_monitoreo": {
+      "nombre": "Sensor para Monitoreo de Dióxido de Carbono, CJMCU-811",
+      "stock": 2,
+      "precio": 155.0,
+      "img": "CJMCU-811"
+    },
+    "sensor_de_presencia": {
+      "nombre": "Sensor de Presencia 24GHz, HLK-LD2410",
+      "stock": 19,
+      "precio": 65.0,
+      "img": "HLK-LD2410B"
+    },
+    "sensor_de_corriente_453": {
+      "nombre": "Sensor de Corriente ACS712 20A",
+      "stock": 0,
+      "precio": 35.0,
+      "img": "SEN-ACS712 20A"
+    },
+    "sensor_de_fuerza_456": {
+      "nombre": "Sensor de Fuerza Resistivo FSR-402",
+      "stock": 3,
+      "precio": 140.0,
+      "img": "FSR-402"
+    },
+    "sensorsonda_de_temperatura": {
+      "nombre": "Sensor/Sonda de Temperatura Digital Sumergible DS18B20 con Conector Hembra JST XH2.54",
+      "stock": 5,
+      "precio": 45.0,
+      "img": "SEN-DS18B20 JST"
+    },
+    "sensor_de_fuerza_458": {
+      "nombre": "Sensor de Fuerza Resistivo FSR-406",
+      "stock": 5,
+      "precio": 125.0,
+      "img": "FSR-406"
+    },
+    "mini_sensor_infrarrojo": {
+      "nombre": "Mini Sensor Infrarrojo de Movimiento PIR, SR602",
+      "stock": 18,
+      "precio": 35.0,
+      "img": "PIR-SR602"
+    },
+    "mini_sensor_infrarrojo_460": {
+      "nombre": "Mini Sensor Infrarrojo de Movimiento PIR, SR505",
+      "stock": 15,
+      "precio": 35.0,
+      "img": "PIR-SR505"
+    },
+    "sensor_de_presión_461": {
+      "nombre": "Sensor de Presión Atmosférica, Temperatura y Humedad, AHT20 + BMP280",
+      "stock": 34,
+      "precio": 30.0,
+      "img": "SEN-AHT20 + BMP280"
+    },
+    "luz_led_solar": {
+      "nombre": "Luz Led Solar para Exteriores con Sensor de Movimiento, 40 Leds, T2866-40SMD",
+      "stock": 0,
+      "precio": 45.0,
+      "img": "T2866-40SMD"
+    },
+    "luz_led_solar_463": {
+      "nombre": "Luz Led Solar para Exteriores con Sensor de Movimiento, Alarma y Control Remoto, 24 Leds, BK-666",
+      "stock": 1,
+      "precio": 60.0,
+      "img": "BK-666"
+    },
+    "luz_led_solar_464": {
+      "nombre": "Luz Led Solar para Exteriores con Sensor de Movimiento, 100 Leds, BK-100",
+      "stock": 5,
+      "precio": 65.0,
+      "img": "BK-100"
+    },
+    "luz_led_solar_465": {
+      "nombre": "Luz Led Solar para Exteriores con Sensor de Movimiento, 102 Leds, 801-4COB",
+      "stock": 0,
+      "precio": 75.0,
+      "img": "801-4COB"
+    },
+    "módulo_sensor_digital": {
+      "nombre": "Módulo Sensor Digital de Intensidad Óptica de Iluminación, BH1750, BH1750FVI",
+      "stock": 9,
+      "precio": 50.0,
+      "img": "MD-BH1750FVI"
+    },
+    "sensor_detector_de_467": {
+      "nombre": "Sensor Detector de Gas Metano 300-10000PPM, MP-4",
+      "stock": 8,
+      "precio": 50.0,
+      "img": "MP-4"
+    },
+    "módulo_sensor_de_468": {
+      "nombre": "Módulo Sensor de Monitoreo de Pulso Cardíaco, ECG AD8232",
+      "stock": 0,
+      "precio": 115.0,
+      "img": "MD-ECG AD8232"
+    },
+    "sensor_capacitivo_con": {
+      "nombre": "Sensor Capacitivo con Interruptor Táctil Multifuncional",
+      "stock": 20,
+      "precio": 30.0,
+      "img": "SEN-TACT MULT"
+    },
+    "sensor_flotador_interruptor_470": {
+      "nombre": "Sensor Flotador Interruptor de Nivel de Agua Vertical, P52",
+      "stock": 11,
+      "precio": 30.0,
+      "img": "SENS-FLOT P52"
+    },
+    "sensor_flotador_interruptor_471": {
+      "nombre": "Sensor Flotador Interruptor de Nivel de Agua Horizontal, PH2",
+      "stock": 0,
+      "precio": 30.0,
+      "img": "SENS-FLOT PH2"
+    },
+    "detector_de_gases_701": {
+      "nombre": "Detector de Gases con Sensor Integrado de Temperatura y Humedad, BSIDE X4A",
+      "stock": 0,
+      "precio": 380.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2022/05/X4AC.png"
+    }
+  },
+  "arduino_accesorios": {
+    "base_acrilico_compatible": {
+      "nombre": "Base Acrilico compatible con Arduino genérico",
+      "stock": 7,
+      "precio": 25.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/18924-1.jpg"
+    },
+    "cable_usb_a": {
+      "nombre": "Cable USB a USB Tipo C compatible con Arduino de 30 CM",
+      "stock": 102,
+      "precio": 15.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2022/12/CAB-USB-TIPO-CA.png"
+    },
+    "llavero_rfid_1356": {
+      "nombre": "Llavero RFID 13.56 MHz para Lector RC522 compatible con Arduino, Color Negro",
+      "stock": 161,
+      "precio": 5.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/09/LLAV-RFID-BK.png"
+    },
+    "mega_2560": {
+      "nombre": "Placa de desarrollo compatible con Arduino IDE Mega 2560 R3 + Cable USB",
+      "stock": 86,
+      "precio": 235.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/11/Mega-3rd-party.jpg"
+    },
+    "interruptor_de_palanca": {
+      "nombre": "Interruptor de Palanca con Led 12VDC 20A con Protector, Color Azul",
+      "stock": 6,
+      "precio": 35.0,
+      "img": "SW-2516BL"
+    },
+    "interruptor_de_palanca_634": {
+      "nombre": "Interruptor de Palanca con Led 12VDC 20A con Protector, Color Rojo",
+      "stock": 3,
+      "precio": 35.0,
+      "img": "SW-2516RD"
+    },
+    "base_para_circuito": {
+      "nombre": "Base para Circuito Integrado 40 Pines",
+      "stock": 26,
+      "precio": 5.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/40DIP.png"
+    },
+    "base_para_circuito_684": {
+      "nombre": "Base para Circuito Integrado 32 Pines",
+      "stock": 2,
+      "precio": 8.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/16545-4.jpg"
+    },
+    "base_para_circuito_685": {
+      "nombre": "Base para Circuito Integrado 24 Pines",
+      "stock": 4,
+      "precio": 3.5,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/16548-4.jpg"
+    },
+    "base_para_circuito_686": {
+      "nombre": "Base para Circuito Integrado 24 Pines Circulares",
+      "stock": 4,
+      "precio": 6.5,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/16550.jpg"
+    },
+    "base_para_circuito_687": {
+      "nombre": "Base para Circuito Integrado 32 Pines Circulares",
+      "stock": 5,
+      "precio": 9.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/16551.jpg"
+    },
+    "base_para_circuito_688": {
+      "nombre": "Base para Circuito Integrado 28 Pines",
+      "stock": 1,
+      "precio": 7.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/16553-4.jpg"
+    },
+    "base_para_circuito_689": {
+      "nombre": "Base para Circuito Integrado 56 Pines",
+      "stock": 10,
+      "precio": 6.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/BASE-56DIP.png"
+    },
+    "base_para_circuito_690": {
+      "nombre": "Base para Circuito Integrado 6 Pines",
+      "stock": 156,
+      "precio": 1.5,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/6DIP.png"
+    },
+    "base_para_circuito_691": {
+      "nombre": "Base para Circuito Integrado 8 Pines",
+      "stock": 119,
+      "precio": 1.5,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/16558-4.jpg"
+    },
+    "base_para_circuito_692": {
+      "nombre": "Base para Circuito Integrado 16 Pines",
+      "stock": 458,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/16DIP.png"
+    },
+    "base_para_circuito_693": {
+      "nombre": "Base para Circuito Integrado 18 Pines",
+      "stock": 77,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/18DIP.png"
+    },
+    "base_para_circuito_694": {
+      "nombre": "Base para Circuito Integrado 14 Pines",
+      "stock": 138,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/14DIP.png"
+    },
+    "base_para_circuito_698": {
+      "nombre": "Base para Circuito Integrado 28 Pines",
+      "stock": 50,
+      "precio": 3.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/21120-4.jpg"
+    },
+    "base_para_circuito_702": {
+      "nombre": "Base para Circuito Integrado 20 Pines",
+      "stock": 48,
+      "precio": 3.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2022/06/20DIP.png"
+    }
+  },
+  "arduino_shields": {
+    "shield_de_aprendizaje": {
+      "nombre": "Shield de Aprendizaje Multifuncional compatible con Arduino genérico",
+      "stock": 13,
+      "precio": 70.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/SH-APR-MULTA.png"
+    },
+    "joystick_shield_compatible": {
+      "nombre": "Joystick Shield compatible con Arduino genérico",
+      "stock": 10,
+      "precio": 65.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/SH-JOYSTICKC.png"
+    },
+    "usb_host_shield": {
+      "nombre": "USB Host Shield compatible con Arduino genérico",
+      "stock": 5,
+      "precio": 249.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/11/SH-USB-HOSTB.png"
+    },
+    "placa_de_expansión": {
+      "nombre": "Placa de Expansión de Terminal compatible con Arduino IDE, V2",
+      "stock": 28,
+      "precio": 35.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2024/10/SH-UNO-V2B.png"
+    },
+    "placa_de_expansión_416": {
+      "nombre": "Placa de Expansión V5.0 para Sensores",
+      "stock": 29,
+      "precio": 75.0,
+      "img": "SHIELD V5.0"
+    },
+    "shield_cubo_de": {
+      "nombre": "Shield Cubo de Led Azules 4X4X4 para Armar",
+      "stock": 14,
+      "precio": 150.0,
+      "img": "CUBO-4X4X4AZ"
+    }
+  },
+  "arduino_libros": {
+    "libro_en_español": {
+      "nombre": "Libro en Español En busca de Arduino: Un Viaje por la Electrónica",
+      "stock": 1,
+      "precio": 215.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2022/03/9781729037690.png"
+    },
+    "libro_en_español_23": {
+      "nombre": "Libro en Español Sistemas Operativos: Aprende Programando tu Propio Sistema Operativo para Arduino Zero",
+      "stock": 1,
+      "precio": 155.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2022/03/9781089915164.png"
+    }
+  },
+  "arduino_kits": {
+    "kit_para_armar": {
+      "nombre": "Kit para Armar de Seguidor Solar Inteligente compatible con Arduino",
+      "stock": 2,
+      "precio": 699.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/08/ZYA0017F.png"
+    },
+    "kit_para_armar_36": {
+      "nombre": "Kit para Armar de Casa con Sistema Inteligente compatible con Arduino",
+      "stock": 2,
+      "precio": 1029.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/08/ZYA0030.png"
+    },
+    "kit_de_inicio": {
+      "nombre": "Kit de Inicio de Arduino, Nivel Principiante",
+      "stock": 1,
+      "precio": 1869.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/11/STARTER-KIT-NIV-PRINA.png"
+    },
+    "paquete_de_certificación": {
+      "nombre": "Paquete de Certificación Arduino: Kit y Examen En Español",
+      "stock": 1,
+      "precio": 2089.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2023/11/ARDUINO-STARTER-KIT-AKX03020.png"
+    },
+    "kit_sensor_ir": {
+      "nombre": "Kit Sensor IR HX1838 con Control Remoto",
+      "stock": 9,
+      "precio": 30.0,
+      "img": "IR-HX1838"
+    },
+    "kit_chasis_de": {
+      "nombre": "Kit Chasis de Carro 4WD de Aluminio + Sensores, para Armar",
+      "stock": 6,
+      "precio": 675.0,
+      "img": "CHASIS-4WD+SENS ALM"
+    },
+    "kit_de_45": {
+      "nombre": "Kit de 45 Sensores",
+      "stock": 8,
+      "precio": 335.0,
+      "img": "KIT- 45 SENSORES"
+    },
+    "kit_chasis_de_452": {
+      "nombre": "Kit Chasis de Carro 2WD + Sensores, para Armar",
+      "stock": 18,
+      "precio": 355.0,
+      "img": "CHASIS-2WD+SENS"
+    },
+    "kit_chasis_de_454": {
+      "nombre": "Kit Chasis de Carro 4WD de Acrílico Transparente + Sensores, para Armar",
+      "stock": 19,
+      "precio": 450.0,
+      "img": "CHASIS-4WD TRANSP+SENS"
+    },
+    "kit_chasis_de_455": {
+      "nombre": "Kit Chasis de Carro Inteligente 4WD + Sensores, para Armar",
+      "stock": 2,
+      "precio": 720.0,
+      "img": "CHASIS-4WD INT+SENS"
+    },
+    "kit_lampara_para": {
+      "nombre": "Kit Lampara para Armar (No Inclute Leds)",
+      "stock": 3,
+      "precio": 33.0,
+      "img": "26022019-5 KITLAMPARA#20464"
+    },
+    "kit_para_armar_595": {
+      "nombre": "Kit para Armar de Modulo Interruptor de Atenuación Táctil de lámpara LED",
+      "stock": 10,
+      "precio": 95.0,
+      "img": "KIT-ARMSW"
+    },
+    "kit_de_200": {
+      "nombre": "Kit de 200 Luces Led de Distintos Colores de 3mm y 5mm",
+      "stock": 50,
+      "precio": 80.0,
+      "img": "KIT-200 LEDS 3&5MM"
+    },
+    "kit_de_500": {
+      "nombre": "Kit de 500 Luces Led de Distintos Colores de 5mm",
+      "stock": 4,
+      "precio": 239.0,
+      "img": "KIT-500 LEDS 5MM"
+    },
+    "kit_de_500_663": {
+      "nombre": "Kit de 500 Luces Led de Distintos Colores de 3mm",
+      "stock": 51,
+      "precio": 165.0,
+      "img": "KIT-500 LEDS 3MM"
+    },
+    "kit_de_300": {
+      "nombre": "Kit de 300 Luces Led de Distintos Colores de 3mm y 5mm",
+      "stock": 52,
+      "precio": 105.0,
+      "img": "KIT-300 LEDS 3&5MM"
+    },
+    "kit_de_50": {
+      "nombre": "Kit de 50 Luces Led de Distintos Colores de 5mm",
+      "stock": 47,
+      "precio": 30.0,
+      "img": "KIT-50 LEDS 5MM"
+    },
+    "kit_de_66": {
+      "nombre": "Kit de 66 Bases para Circuito Integrado",
+      "stock": 9,
+      "precio": 99.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2022/12/KIT-66DIPA.png"
+    }
+  },
+  "resistencias": {
+    "390k_1_2w": {
+      "nombre": "Resistencia 390K ohm 1/2W",
+      "stock": 32,
+      "precio": 1.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/18277-4.jpg"
+    },
+    "620k_1_2w": {
+      "nombre": "Resistencia 620K ohm 1/2W",
+      "stock": 32,
+      "precio": 1.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/18282-4.jpg"
+    },
+    "2_2m_1_2w": {
+      "nombre": "Resistencia 2.2M ohm 1/2W",
+      "stock": 77,
+      "precio": 1.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/18289-4.jpg"
+    },
+    "30ohm_1_2w": {
+      "nombre": "Resistencia 30 ohm 1/2W",
+      "stock": 23,
+      "precio": 1.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/02/RESIS.png"
+    },
+    "750ohm_1_2w": {
+      "nombre": "Resistencia 750 ohm 1/2W",
+      "stock": 7,
+      "precio": 1.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/18334-4.jpg"
+    },
+    "6_8k_1_2w": {
+      "nombre": "Resistencia 6.8K ohm  1/2W",
+      "stock": 95,
+      "precio": 1.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/18976-4.jpg"
+    },
+    "200ohm_1_2w": {
+      "nombre": "Resistencia 200 ohm 1/2W",
+      "stock": 0,
+      "precio": 1.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/02/RESIS.png"
+    },
+    "360k_2w": {
+      "nombre": "Resistencia 360K 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/03/18428-4.jpg"
+    },
+    "680k_2w": {
+      "nombre": "Resistencia 680K 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/12/RESISTORES.png"
+    },
+    "75ohm_10w": {
+      "nombre": "Resistencia 75 ohm 10W",
+      "stock": 8,
+      "precio": 5.5,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png"
+    },
+    "6_8ohm_5w": {
+      "nombre": "Resistencia 6.8 ohm 15W",
+      "stock": 0,
+      "precio": 8.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png"
+    },
+    "22ohm_5w": {
+      "nombre": "Resistencia 22 ohm 15W",
+      "stock": 12,
+      "precio": 8.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png"
+    },
+    "15ohm_5w": {
+      "nombre": "Resistencia de Alambre 15 ohm 15W",
+      "stock": 0,
+      "precio": 11.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png"
+    },
+    "0_2ohm_10w": {
+      "nombre": "Resistencia 0.2 ohm 10W",
+      "stock": 8,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png"
+    },
+    "9_1ohm_5w": {
+      "nombre": "Resistencia 9.1 ohm 5W",
+      "stock": 10,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "1ohm_10w": {
+      "nombre": "Resistencia 1 ohm 10W",
+      "stock": 21,
+      "precio": 7.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png"
+    },
+    "220ohm_5w": {
+      "nombre": "Resistencia de Alambre 220 ohm 5W",
+      "stock": 15,
+      "precio": 5.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "2_2ohm_5w": {
+      "nombre": "Resistencia 2.2 ohm 15W",
+      "stock": 6,
+      "precio": 8.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png"
+    },
+    "2_2ohm_5w_73": {
+      "nombre": "Resistencia 2.2 ohm 5W",
+      "stock": 19,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "10ohm_5w": {
+      "nombre": "Resistencia 10 ohm 15W",
+      "stock": 1,
+      "precio": 8.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png"
+    },
+    "27ohm_5w": {
+      "nombre": "Resistencia 27 ohm 5W",
+      "stock": 34,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "100ohm_10w": {
+      "nombre": "Resistencia de Alambre 100 ohm 10W",
+      "stock": 25,
+      "precio": 8.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png"
+    },
+    "91ohm_5w": {
+      "nombre": "Resistencia 91 ohm 5W",
+      "stock": 10,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "300ohm_5w": {
+      "nombre": "Resistencia 300 ohm 5W",
+      "stock": 10,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "5_1ohm_5w": {
+      "nombre": "Resistencia 5.1 ohm 5W",
+      "stock": 17,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "5_6ohm_5w": {
+      "nombre": "Resistencia 5.6 ohm 5W",
+      "stock": 7,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "6_8ohm_5w_81": {
+      "nombre": "Resistencia 6.8 ohm 5W",
+      "stock": 9,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5WCA.png"
+    },
+    "0_5ohm_5w": {
+      "nombre": "Resistencia 0.5 ohm 5W",
+      "stock": 0,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "1_2ohm_5w": {
+      "nombre": "Resistencia 1.2 ohm 5W",
+      "stock": 10,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5WCA.png"
+    },
+    "10ohm_5w_84": {
+      "nombre": "Resistencia de Cemento 10 ohm 5W",
+      "stock": 25,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "12ohm_5w": {
+      "nombre": "Resistencia 12 ohm 5W",
+      "stock": 10,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "0_22ohm_5w": {
+      "nombre": "Resistencia de Alambre 0.22 ohm 5W",
+      "stock": 13,
+      "precio": 53.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "2_2k_10w": {
+      "nombre": "Resistencia 2.2K 10W",
+      "stock": 10,
+      "precio": 7.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png"
+    },
+    "10k_5w": {
+      "nombre": "Resistencia 10K 5W",
+      "stock": 23,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "1_5ohm_10w": {
+      "nombre": "Resistencia 1.5 ohm 10W",
+      "stock": 10,
+      "precio": 7.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png"
+    },
+    "2_2k_5w": {
+      "nombre": "Resistencia 2.2K 5W",
+      "stock": 25,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "8_2ohm_10w": {
+      "nombre": "Resistencia 8.2 ohm 10W",
+      "stock": 10,
+      "precio": 7.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png"
+    },
+    "470ohm_5w": {
+      "nombre": "Resistencia de Cemento 470 ohm 5W",
+      "stock": 26,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "2_2ohm_10w": {
+      "nombre": "Resistencia 2.2 ohm 10W",
+      "stock": 10,
+      "precio": 7.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png"
+    },
+    "33ohm_5w": {
+      "nombre": "Resistencia 33 ohm 5W",
+      "stock": 5,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "10ohm_10w": {
+      "nombre": "Resistencia de Alambre 10 ohm 10W",
+      "stock": 10,
+      "precio": 7.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png"
+    },
+    "4_7k_5w": {
+      "nombre": "Resistencia 4.7K 5W",
+      "stock": 0,
+      "precio": 5.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "47ohm_5w": {
+      "nombre": "Resistencia de Cemento 47 ohm 5W",
+      "stock": 16,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "330ohm_5w": {
+      "nombre": "Resistencia de Alambre 330 ohm 5W",
+      "stock": 3,
+      "precio": 5.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "0_82ohm_5w": {
+      "nombre": "Resistencia 0.82 ohm 5W",
+      "stock": 10,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "750ohm_5w": {
+      "nombre": "Resistencia 750 ohm 5W",
+      "stock": 10,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "3_3ohm_10w": {
+      "nombre": "Resistencia 3.3ohm 10W",
+      "stock": 10,
+      "precio": 6.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png"
+    },
+    "33ohm_10w": {
+      "nombre": "Resistencia 33ohm 10W",
+      "stock": 10,
+      "precio": 7.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png"
+    },
+    "2_7ohm_10w": {
+      "nombre": "Resistencia 2.7 ohm 10W",
+      "stock": 10,
+      "precio": 7.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png"
+    },
+    "8_2ohm_5w": {
+      "nombre": "Resistencia 8.2 ohm 5W",
+      "stock": 15,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2019/01/RES5W.png"
+    },
+    "15ohm_10w": {
+      "nombre": "Resistencia 15 ohm 10W",
+      "stock": 27,
+      "precio": 7.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png"
+    },
+    "470ohm_10w": {
+      "nombre": "Resistencia 470ohm 10W",
+      "stock": 8,
+      "precio": 6.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES10W.png"
+    },
+    "47ohm_5w_107": {
+      "nombre": "Resistencia de Alambre 47 ohm 15W",
+      "stock": 7,
+      "precio": 11.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png"
+    },
+    "33ohm_5w_108": {
+      "nombre": "Resistencia 33 ohm 15W",
+      "stock": 22,
+      "precio": 10.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png"
+    },
+    "100ohm_5w": {
+      "nombre": "Resistencia 100 ohm 15W",
+      "stock": 27,
+      "precio": 11.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png"
+    },
+    "22ohm_5w_110": {
+      "nombre": "Resistencia 22 ohm 5W",
+      "stock": 4,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "4_7ohm_5w": {
+      "nombre": "Resistencia de Cemento 4.7 ohm 5W",
+      "stock": 37,
+      "precio": 5.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "15ohm_5w_112": {
+      "nombre": "Resistencia 15 ohm 5W",
+      "stock": 10,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5WCA.png"
+    },
+    "12ohm_5w_113": {
+      "nombre": "Resistencia 12 ohm 5W",
+      "stock": 8,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png"
+    },
+    "39ohm_5w": {
+      "nombre": "Resistencia 39 ohm 5W",
+      "stock": 28,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES15W.png"
+    },
+    "18ohm_5w": {
+      "nombre": "Resistencia 18 ohm 5W",
+      "stock": 10,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5WC.png"
+    },
+    "8_2ohm_5w_116": {
+      "nombre": "Resistencia 8.2 ohm 5W",
+      "stock": 24,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5WCA.png"
+    },
+    "7_5ohm_5w": {
+      "nombre": "Resistencia 7.5 ohm 5W",
+      "stock": 9,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5WC.png"
+    },
+    "75ohm_5w": {
+      "nombre": "Resistencia 75 ohm 5W",
+      "stock": 10,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5WC.png"
+    },
+    "700ohm_5w": {
+      "nombre": "Resistencia 700 ohm 5W",
+      "stock": 9,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "8_2k_5w": {
+      "nombre": "Resistencia 8.2 k 5W",
+      "stock": 9,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5WCA.png"
+    },
+    "0_27ohm_5w": {
+      "nombre": "Resistencia 0.27 ohm 5W",
+      "stock": 20,
+      "precio": 4.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/RES5W.png"
+    },
+    "18ohm_1_2w": {
+      "nombre": "Resistencia 18 ohm 1/2W",
+      "stock": 30,
+      "precio": 1.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/18307-4.jpg"
+    },
+    "910ohm_1_2w": {
+      "nombre": "Resistencia 910 ohm 1/2W",
+      "stock": 43,
+      "precio": 1.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/18336-4.jpg"
+    },
+    "3_6k_1_2w": {
+      "nombre": "Resistencia 3.6K ohm 1/2W",
+      "stock": 19,
+      "precio": 1.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/18238-4.jpg"
+    },
+    "36ohm_1_2w": {
+      "nombre": "Resistencia 36 ohm 1/2W",
+      "stock": 30,
+      "precio": 1.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/18313-4.jpg"
+    },
+    "7_5k_5w": {
+      "nombre": "Resistencia 7.5K 5W",
+      "stock": 2,
+      "precio": 5.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/18501-4.jpg"
+    },
+    "56ohm_5w": {
+      "nombre": "Resistencia 56 ohm 5W",
+      "stock": 2,
+      "precio": 5.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/18634-4.jpg"
+    },
+    "6_8ohm_5w_128": {
+      "nombre": "Resistencia 6.8 ohm 5W",
+      "stock": 2,
+      "precio": 5.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/18634-4.jpg"
+    },
+    "270ohm_2w": {
+      "nombre": "Resistencia 270 ohm 2W",
+      "stock": 3,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_5ohm_2w": {
+      "nombre": "Resistencia 0.5 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "8_2k_2w": {
+      "nombre": "Resistencia 8.2K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_51ohm_2w": {
+      "nombre": "Resistencia 0.51 ohm 2W",
+      "stock": 1,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "30ohm_2w": {
+      "nombre": "Resistencia 30 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "910k_2w": {
+      "nombre": "Resistencia 910K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "3k_2w": {
+      "nombre": "Resistencia 3K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "360ohm_2w": {
+      "nombre": "Resistencia 360 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "4_7ohm_2w": {
+      "nombre": "Resistencia 4.7 ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_91ohm_2w": {
+      "nombre": "Resistencia 0.91 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "6_2k_2w": {
+      "nombre": "Resistencia 6.2K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "9_1k_2w": {
+      "nombre": "Resistencia 9.1K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "2_4k_2w": {
+      "nombre": "Resistencia 2.4K ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "27k_2w": {
+      "nombre": "Resistencia 27K ohm 2W",
+      "stock": 3,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "5_1k_2w": {
+      "nombre": "Resistencia 5.1K ohm 2W",
+      "stock": 1,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_56ohm_2w": {
+      "nombre": "Resistencia 0.56 ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "510ohm_2w": {
+      "nombre": "Resistencia 510 ohm 2W",
+      "stock": 1,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "7_5ohm_2w": {
+      "nombre": "Resistencia 7.5 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "3_9ohm_2w": {
+      "nombre": "Resistencia 3.9 ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "47k_2w": {
+      "nombre": "Resistencia 47K ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "2m_2w": {
+      "nombre": "Resistencia 2M ohm 2W",
+      "stock": 4,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "8_2ohm_2w": {
+      "nombre": "Resistencia 8.2 ohm 2W",
+      "stock": 1,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "1_2ohm_2w": {
+      "nombre": "Resistencia 1.2 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "24ohm_2w": {
+      "nombre": "Resistencia 24 ohm 2W",
+      "stock": 1,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_2ohm_2w": {
+      "nombre": "Resistencia 0.2 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "220k_2w": {
+      "nombre": "Resistencia 220K ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "10k_2w": {
+      "nombre": "Resistencia 10K ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "91k_2w": {
+      "nombre": "Resistencia 91K ohm 2W",
+      "stock": 3,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "750ohm_2w": {
+      "nombre": "Resistencia 750 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "6_8ohm_2w": {
+      "nombre": "Resistencia 6.8 ohm 2W",
+      "stock": 2,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "1_2m_2w": {
+      "nombre": "Resistencia 1.2M ohm 2W",
+      "stock": 2,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "30k_2w": {
+      "nombre": "Resistencia 30K ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "300k_2w": {
+      "nombre": "Resistencia 300K ohm 2W",
+      "stock": 3,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "820ohm_2w": {
+      "nombre": "Resistencia 820 ohm 2W",
+      "stock": 3,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "20k_2w": {
+      "nombre": "Resistencia 20K ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "51ohm_2w": {
+      "nombre": "Resistencia 51 ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "20ohm_2w": {
+      "nombre": "Resistencia 20 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "150ohm_2w": {
+      "nombre": "Resistencia 150 ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "290k_2w": {
+      "nombre": "Resistencia 290K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "2_7ohm_2w": {
+      "nombre": "Resistencia 2.7 ohm 2W",
+      "stock": 3,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_47ohm_2w": {
+      "nombre": "Resistencia 0.47 ohm 2W",
+      "stock": 4,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "3_6k_2w": {
+      "nombre": "Resistencia 3.6K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "2_4ohm_2w": {
+      "nombre": "Resistencia 2.4 ohm 2W",
+      "stock": 4,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "12k_2w": {
+      "nombre": "Resistencia 12K ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "430k_2w": {
+      "nombre": "Resistencia 430K ohm 2W",
+      "stock": 4,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "330k_2w": {
+      "nombre": "Resistencia 330K ohm 2W",
+      "stock": 2,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "4_3k_2w": {
+      "nombre": "Resistencia 4.3K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_39ohm_2w": {
+      "nombre": "Resistencia 0.39 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "390ohm_2w": {
+      "nombre": "Resistencia 390 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "240k_2w": {
+      "nombre": "Resistencia 240K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "39k_2w": {
+      "nombre": "Resistencia 39K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "6_2ohm_2w": {
+      "nombre": "Resistencia 6.2 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "1_5k_2w": {
+      "nombre": "Resistencia 1.5K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "620ohm_2w": {
+      "nombre": "Resistencia 620 ohm 2W",
+      "stock": 4,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_27ohm_2w": {
+      "nombre": "Resistencia 0.27 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "68k_2w": {
+      "nombre": "Resistencia 68K ohm 2W",
+      "stock": 4,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "36k_2w": {
+      "nombre": "Resistencia 36K ohm 2W",
+      "stock": 4,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_68ohm_2w": {
+      "nombre": "Resistencia 0.68 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "5_1ohm_2w": {
+      "nombre": "Resistencia 5.1 ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "91ohm_2w": {
+      "nombre": "Resistencia 91 ohm 2W",
+      "stock": 4,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_12ohm_2w": {
+      "nombre": "Resistencia 0.12 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "1_5m_2w": {
+      "nombre": "Resistencia 1.5M ohm 2W",
+      "stock": 4,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "24k_2w": {
+      "nombre": "Resistencia 24K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_15ohm_2w": {
+      "nombre": "Resistencia 0.15 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "36ohm_2w": {
+      "nombre": "Resistencia 36 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "27ohm_2w": {
+      "nombre": "Resistencia 27 ohm 2W",
+      "stock": 1,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "200ohm_2w": {
+      "nombre": "Resistencia 200 ohm 2W",
+      "stock": 1,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_3ohm_2w": {
+      "nombre": "Resistencia 0.3 ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "68ohm_2w": {
+      "nombre": "Resistencia 68 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "4_3ohm_2w": {
+      "nombre": "Resistencia 4.3 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "39ohm_2w": {
+      "nombre": "Resistencia 39 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "110ohm_2w": {
+      "nombre": "Resistencia 110 ohm 2W",
+      "stock": 4,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "62ohm_2w": {
+      "nombre": "Resistencia 62 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "1_8ohm_2w": {
+      "nombre": "Resistencia 1.8 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "620k_2w": {
+      "nombre": "Resistencia 620K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "51k_2w": {
+      "nombre": "Resistencia 51K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "2k_2w": {
+      "nombre": "Resistencia 2K ohm 2W",
+      "stock": 1,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "75k_2w": {
+      "nombre": "Resistencia 75K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "3ohm_2w": {
+      "nombre": "Resistencia 3 ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "200k_2w": {
+      "nombre": "Resistencia 200K ohm 2W",
+      "stock": 1,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "1_2k_2w": {
+      "nombre": "Resistencia 1.2K ohm 2W",
+      "stock": 1,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "75ohm_2w": {
+      "nombre": "Resistencia 75 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "82ohm_2w": {
+      "nombre": "Resistencia 82 ohm 2W",
+      "stock": 4,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "560k_2w": {
+      "nombre": "Resistencia 560K ohm 2W",
+      "stock": 4,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "1m_2w": {
+      "nombre": "Resistencia 1M ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "33ohm_2w": {
+      "nombre": "Resistencia 33 ohm 2W",
+      "stock": 3,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "82k_2w": {
+      "nombre": "Resistencia 82K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "56ohm_2w": {
+      "nombre": "Resistencia 56 ohm 2W",
+      "stock": 3,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_62ohm_2w": {
+      "nombre": "Resistencia 0.62ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "180k_2w": {
+      "nombre": "Resistencia 180K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "3_3k_2w": {
+      "nombre": "Resistencia 3.3K ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "200ohm_1_4w": {
+      "nombre": "Resistencia 200 ohm 3W",
+      "stock": 5,
+      "precio": 3.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/18614-4.jpg"
+    },
+    "560ohm_1_4w": {
+      "nombre": "Resistencia 560 ohm 3W",
+      "stock": 10,
+      "precio": 3.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/18620-4.jpg"
+    },
+    "6_8ohm_1_4w": {
+      "nombre": "Resistencia 6.8 ohm 3W",
+      "stock": 20,
+      "precio": 3.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/18634-4.jpg"
+    },
+    "2_7k_2w": {
+      "nombre": "Resistencia 2.7K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "1_1k_2w": {
+      "nombre": "Resistencia 1.1K ohm 2W",
+      "stock": 1,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_24ohm_2w": {
+      "nombre": "Resistencia 0.24 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "330ohm_2w": {
+      "nombre": "Resistencia 330 ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "7_5k_2w": {
+      "nombre": "Resistencia 7.5K ohm 2W",
+      "stock": 4,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "56k_2w": {
+      "nombre": "Resistencia 56K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "1_8k_2w": {
+      "nombre": "Resistencia 1.8K ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_22ohm_2w": {
+      "nombre": "Resistencia 0.22 ohm 2W",
+      "stock": 2,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "180ohm_2w": {
+      "nombre": "Resistencia 180 ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "43k_2w": {
+      "nombre": "Resistencia 43K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "43ohm_2w": {
+      "nombre": "Resistencia 43 ohm 2W",
+      "stock": 4,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "9_1ohm_2w": {
+      "nombre": "Resistencia 9.1 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "150k_2w": {
+      "nombre": "Resistencia 150K ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "750k_2w": {
+      "nombre": "Resistencia 750K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_82ohm_2w": {
+      "nombre": "Resistencia 0.82 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "120k_2w": {
+      "nombre": "Resistencia 120K ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "10m_2w": {
+      "nombre": "Resistencia 10M ohm 2W",
+      "stock": 1,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "2_2m_2w": {
+      "nombre": "Resistencia 2.2M ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "5_6k_2w": {
+      "nombre": "Resistencia 5.6K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "470k_2w": {
+      "nombre": "Resistencia 470K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_36ohm_2w": {
+      "nombre": "Resistencia 0.36 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "15ohm_2w": {
+      "nombre": "Resistencia 15 ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "0_75ohm_2w": {
+      "nombre": "Resistencia 0.75 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "18ohm_2w": {
+      "nombre": "Resistencia 18 ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "100k_2w": {
+      "nombre": "Resistencia 100K ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "62k_2w": {
+      "nombre": "Resistencia 62K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "2_2k_2w": {
+      "nombre": "Resistencia 2.2K ohm 2W",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "33k_2w": {
+      "nombre": "Resistencia 33K ohm 2W",
+      "stock": 5,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    },
+    "2ohm_2w": {
+      "nombre": "Resistencia 2 ohm 2W",
+      "stock": 2,
+      "precio": 2.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/06/RES.jpg"
+    }
+  },
+  "capacitores": {
+    "2200uf_3v": {
+      "nombre": "Capacitor Electrolítico 2200uf 6.3V",
+      "stock": 81,
+      "precio": 4.0,
+      "img": "CAP-2200UF 6.3V"
+    },
+    "1000uf_3v": {
+      "nombre": "Capacitor Electrolítico 1000uf 6.3V",
+      "stock": 0,
+      "precio": 3.0,
+      "img": "CAP-1000UF 6.3V"
+    },
+    "470uf_3v": {
+      "nombre": "Capacitor Electrolítico 470uf 6.3V",
+      "stock": 49,
+      "precio": 3.0,
+      "img": "CAP-470UF 6.3V"
+    },
+    "560uf_3v": {
+      "nombre": "Capacitor Electrolítico 560uf 6.3V",
+      "stock": 54,
+      "precio": 2.0,
+      "img": "CAP-560UF 6.3V"
+    },
+    "1000uf_10v": {
+      "nombre": "Capacitor Electrolítico 1000uf 10V",
+      "stock": 43,
+      "precio": 4.0,
+      "img": "CAP-1000UF 10V"
+    },
+    "capacitor_electrolítico_22": {
+      "nombre": "Capacitor Electrolítico 22 uf 10V",
+      "stock": 4,
+      "precio": 2.5,
+      "img": "22UF 10V"
+    },
+    "2200uf_10v": {
+      "nombre": "Capacitor Electrolítico 2200uf 10V",
+      "stock": 2,
+      "precio": 3.0,
+      "img": "CAP-2200UF 10V"
+    },
+    "capacitor_electrolítico_33": {
+      "nombre": "Capacitor Electrolítico 33 uf 10V",
+      "stock": 8,
+      "precio": 1.5,
+      "img": "33UF 10V"
+    },
+    "4700uf_10v": {
+      "nombre": "Capacitor Electrolítico 4700uf 10V",
+      "stock": 6,
+      "precio": 5.0,
+      "img": "CAP-4700UF 10V"
+    },
+    "150uf_16v": {
+      "nombre": "Capacitor Electrolítico 150uf 16V",
+      "stock": 0,
+      "precio": 2.0,
+      "img": "CAP-150UF 16V"
+    },
+    "500uf_16v": {
+      "nombre": "Capacitor Electrolítico 500uf 16V",
+      "stock": 17,
+      "precio": 5.0,
+      "img": "CAP-500UF 16V"
+    },
+    "capacitor_electrolítico_68": {
+      "nombre": "Capacitor Electrolítico 6.8 uf 16V",
+      "stock": 12,
+      "precio": 1.5,
+      "img": "6.8UF 16V"
+    },
+    "capacitor_electrolítico_15": {
+      "nombre": "Capacitor Electrolítico 15 uf 16V",
+      "stock": 0,
+      "precio": 1.5,
+      "img": "15UF 16V"
+    },
+    "6800uf_16v": {
+      "nombre": "Capacitor Electrolítico 6800uf 16V",
+      "stock": 12,
+      "precio": 12.0,
+      "img": "CAP-6800UF 16V"
+    },
+    "3_3uf_25v": {
+      "nombre": "Capacitor Electrolítico 3.3uf 25V",
+      "stock": 13,
+      "precio": 1.5,
+      "img": "3.3UF 25V"
+    },
+    "capacitor_electrolítico_68_267": {
+      "nombre": "Capacitor Electrolítico 6.8 uf 25V",
+      "stock": 0,
+      "precio": 1.5,
+      "img": "6.8UF 25V"
+    },
+    "capacitor_electrolítico_25": {
+      "nombre": "Capacitor Electrolítico 25 uf 25V",
+      "stock": 0,
+      "precio": 2.5,
+      "img": "25UF 25V"
+    },
+    "1uf_35v": {
+      "nombre": "Capacitor Electrolítico 1uf 35V",
+      "stock": 93,
+      "precio": 1.5,
+      "img": "CAP-1UF 35V"
+    },
+    "2_2uf_35v": {
+      "nombre": "Capacitor Electrolítico 2.2uf 35V",
+      "stock": 12,
+      "precio": 1.5,
+      "img": "2.2UF 35V"
+    },
+    "22uf_35v": {
+      "nombre": "Capacitor Electrolítico 22uf 35V",
+      "stock": 45,
+      "precio": 1.5,
+      "img": "CAP-22UF 35V"
+    },
+    "220uf_35v": {
+      "nombre": "Capacitor Electrolítico 220uf 35V",
+      "stock": 0,
+      "precio": 3.0,
+      "img": "220UF 35V"
+    },
+    "3_3uf_35v": {
+      "nombre": "Capacitor Electrolítico 3.3uf 35V",
+      "stock": 12,
+      "precio": 2.5,
+      "img": "3.3UF 35V"
+    },
+    "33uf_35v": {
+      "nombre": "Capacitor Electrolítico 33uf 35V",
+      "stock": 0,
+      "precio": 1.5,
+      "img": "CAP-33UF 35V"
+    },
+    "330uf_35v": {
+      "nombre": "Capacitor Electrolítico 330uf 35V",
+      "stock": 34,
+      "precio": 3.0,
+      "img": "CAP-330UF 35V"
+    },
+    "3300uf_35v": {
+      "nombre": "Capacitor Electrolítico 3300uf 35V",
+      "stock": 20,
+      "precio": 12.0,
+      "img": "CAP-3300UF 35V"
+    },
+    "4_7uf_35v": {
+      "nombre": "Capacitor Electrolítico 4.7uf 35V",
+      "stock": 14,
+      "precio": 1.5,
+      "img": "CAP-4.7UF 35V"
+    },
+    "47uf_35v": {
+      "nombre": "Capacitor Electrolítico 47uf 35V",
+      "stock": 23,
+      "precio": 1.5,
+      "img": "47UF 35V"
+    },
+    "capacitor_electrolítico_68_279": {
+      "nombre": "Capacitor Electrolítico 6.8 uf 50V",
+      "stock": 11,
+      "precio": 1.5,
+      "img": "6.8UF 50V"
+    },
+    "capacitor_electrolítico_5": {
+      "nombre": "Capacitor Electrolítico 5 uf 50V",
+      "stock": 7,
+      "precio": 2.5,
+      "img": "5UF 50V"
+    },
+    "30uf_50v": {
+      "nombre": "Capacitor Electrolítico 30uf 50V",
+      "stock": 34,
+      "precio": 4.0,
+      "img": "CAP-30UF 50V"
+    },
+    "2_2uf_63v": {
+      "nombre": "Capacitor Electrolítico 2.2uf 63V",
+      "stock": 100,
+      "precio": 2.0,
+      "img": "CAP-2.2UF 63V"
+    },
+    "22uf_63v": {
+      "nombre": "Capacitor Electrolítico 22uf 63V",
+      "stock": 38,
+      "precio": 2.0,
+      "img": "CAP-22UF 63V"
+    },
+    "680uf_63v": {
+      "nombre": "Capacitor Electrolítico 680uf 63V",
+      "stock": 24,
+      "precio": 10.0,
+      "img": "CAP-680UF 63V"
+    },
+    "10uf_100v": {
+      "nombre": "Capacitor Electrolítico 10uf 100V",
+      "stock": 12,
+      "precio": 3.0,
+      "img": "CAP-10UF 100V"
+    },
+    "capacitor_electrolítico_68_286": {
+      "nombre": "Capacitor Electrolítico 6.8 uf 63V",
+      "stock": 12,
+      "precio": 2.5,
+      "img": "6.8UF 63V"
+    },
+    "100uf_100v": {
+      "nombre": "Capacitor Electrolítico 100uf 100V",
+      "stock": 20,
+      "precio": 4.0,
+      "img": "CAP-100UF 100V"
+    },
+    "2200uf_100v": {
+      "nombre": "Capacitor Electrolítico 2200uf 100V",
+      "stock": 6,
+      "precio": 50.0,
+      "img": "2200UF 100V"
+    },
+    "3_3uf_100v": {
+      "nombre": "Capacitor Electrolítico 3.3uf 100V",
+      "stock": 6,
+      "precio": 3.0,
+      "img": "3.3UF 100V"
+    },
+    "3300uf_100v": {
+      "nombre": "Capacitor Electrolítico 3300uf 100V",
+      "stock": 0,
+      "precio": 60.0,
+      "img": "CAP-3300UF 100V"
+    },
+    "330uf_100v": {
+      "nombre": "Capacitor Electrolítico 330uf 100V",
+      "stock": 28,
+      "precio": 12.0,
+      "img": "CAP-330UF 100V"
+    },
+    "capacitor_electrolítico_47": {
+      "nombre": "Capacitor Electrolítico 4.7 uf 100V",
+      "stock": 44,
+      "precio": 3.0,
+      "img": "4.7UF 100V"
+    },
+    "470uf_100v": {
+      "nombre": "Capacitor Electrolítico 470uf 100V",
+      "stock": 25,
+      "precio": 12.0,
+      "img": "CAP-470UF 100V"
+    },
+    "3_3uf_160v": {
+      "nombre": "Capacitor Electrolítico 3.3uf 160V",
+      "stock": 10,
+      "precio": 4.0,
+      "img": "3.3UF 160V"
+    },
+    "22uf_160v": {
+      "nombre": "Capacitor Electrolítico 22uf 160V",
+      "stock": 33,
+      "precio": 4.0,
+      "img": "CAP-22UF 160V"
+    },
+    "330uf_160v": {
+      "nombre": "Capacitor Electrolítico 330uf 160V",
+      "stock": 11,
+      "precio": 12.0,
+      "img": "CAP-330UF 160V"
+    },
+    "33uf_160v": {
+      "nombre": "Capacitor Electrolítico 33uf 160V",
+      "stock": 25,
+      "precio": 4.0,
+      "img": "CAP-33UF 160V"
+    },
+    "2_2uf_160v": {
+      "nombre": "Capacitor Electrolítico 2.2uf 160V",
+      "stock": 33,
+      "precio": 3.0,
+      "img": "CAP-2.2UF 160V"
+    },
+    "capacitor_electrolítico_47_299": {
+      "nombre": "Capacitor Electrolítico 4.7 uf 160V",
+      "stock": 29,
+      "precio": 2.0,
+      "img": "CAP-4.7UF 160V"
+    },
+    "6_8uf_160v": {
+      "nombre": "Capacitor Electrolítico 6.8uf 160V",
+      "stock": 37,
+      "precio": 2.5,
+      "img": "CAP-6.8UF 160V"
+    },
+    "1uf_200v": {
+      "nombre": "Capacitor Electrolítico 1uf 200V",
+      "stock": 12,
+      "precio": 4.0,
+      "img": "1UF 200V"
+    },
+    "capacitor_electrolítico_10": {
+      "nombre": "Capacitor Electrolítico 10 uf 200V",
+      "stock": 2,
+      "precio": 3.0,
+      "img": ""
+    },
+    "100uf_200v": {
+      "nombre": "Capacitor Electrolítico 100uf 200V",
+      "stock": 32,
+      "precio": 8.0,
+      "img": "CAP-100UF 200V"
+    },
+    "2_2uf_200v": {
+      "nombre": "Capacitor Electrolítico 2.2uf 200V",
+      "stock": 10,
+      "precio": 2.5,
+      "img": "2.2UF 200V"
+    },
+    "22uf_200v": {
+      "nombre": "Capacitor Electrolítico 22uf 200V",
+      "stock": 24,
+      "precio": 3.5,
+      "img": "CAP-22UF 200V"
+    },
+    "220uf_200v": {
+      "nombre": "Capacitor Electrolítico 220uf 200V",
+      "stock": 5,
+      "precio": 12.0,
+      "img": "220UF 200V"
+    },
+    "3_3uf_200v": {
+      "nombre": "Capacitor Electrolítico 3.3uf 200V",
+      "stock": 12,
+      "precio": 2.5,
+      "img": "3.3UF 200V"
+    },
+    "capacitor_electrolítico_47_308": {
+      "nombre": "Capacitor Electrolítico 47 uf 200V",
+      "stock": 8,
+      "precio": 5.0,
+      "img": "CAP-47UF 200V"
+    },
+    "capacitor_electrolítico_560": {
+      "nombre": "Capacitor Electrolítico 560 uf 200V",
+      "stock": 1,
+      "precio": 30.0,
+      "img": "560UF 200V"
+    },
+    "1uf_250v": {
+      "nombre": "Capacitor Electrolítico 1uf 250V",
+      "stock": 16,
+      "precio": 2.0,
+      "img": "1UF 250V"
+    },
+    "22uf_250v": {
+      "nombre": "Capacitor Electrolítico 22uf 250V",
+      "stock": 6,
+      "precio": 5.0,
+      "img": "CAP-22UF 250V"
+    },
+    "220uf_250v": {
+      "nombre": "Capacitor Electrolítico 220uf 250V",
+      "stock": 1,
+      "precio": 18.0,
+      "img": "220UF 250V"
+    },
+    "3_3uf_250v": {
+      "nombre": "Capacitor Electrolítico 3.3uf 250V",
+      "stock": 25,
+      "precio": 6.0,
+      "img": "3.3UF 250V"
+    },
+    "33uf_250v": {
+      "nombre": "Capacitor Electrolítico 33uf 250V",
+      "stock": 34,
+      "precio": 6.0,
+      "img": "CAP-33UF 250V"
+    },
+    "47uf_250v": {
+      "nombre": "Capacitor Electrolítico 47uf 250V",
+      "stock": 23,
+      "precio": 6.0,
+      "img": "CAP-47UF 250V"
+    },
+    "470uf_250v": {
+      "nombre": "Capacitor Electrolítico 470uf 250V",
+      "stock": 0,
+      "precio": 35.0,
+      "img": "470UF 250V"
+    },
+    "1uf_400v": {
+      "nombre": "Capacitor Electrolítico 1uf 400V",
+      "stock": 35,
+      "precio": 5.0,
+      "img": "CAP-1UF 400V"
+    },
+    "2_2uf_400v": {
+      "nombre": "Capacitor Electrolítico 2.2uf 400V",
+      "stock": 35,
+      "precio": 4.0,
+      "img": "CAP-2.2UF 400V"
+    },
+    "4_7uf_400v": {
+      "nombre": "Capacitor Electrolítico 4.7uf 400V",
+      "stock": 18,
+      "precio": 3.5,
+      "img": "CAP-4.7UF 400V"
+    },
+    "330uf_400v": {
+      "nombre": "Capacitor Electrolítico 330uf 400V",
+      "stock": 7,
+      "precio": 75.0,
+      "img": "330UF 400V"
+    },
+    "capacitor_cerámico_10pf": {
+      "nombre": "Capacitor Cerámico 10pf 3KV",
+      "stock": 10,
+      "precio": 2.5,
+      "img": "10PF 3KV"
+    },
+    "capacitor_cerámico_20pf": {
+      "nombre": "Capacitor Cerámico 20pf 3KV",
+      "stock": 8,
+      "precio": 2.5,
+      "img": "20PF 3KV"
+    },
+    "capacitor_cerámico_27pf": {
+      "nombre": "Capacitor Cerámico 27pf 3KV",
+      "stock": 8,
+      "precio": 2.5,
+      "img": "27PF 3KV"
+    },
+    "capacitor_cerámico_47pf": {
+      "nombre": "Capacitor Cerámico 47pf 3KV",
+      "stock": 5,
+      "precio": 2.5,
+      "img": "47PF 3KV"
+    },
+    "capacitor_cerámico_101": {
+      "nombre": "Capacitor Cerámico 101 (100pf, 0.1nf, 0.0001uf) 3KV",
+      "stock": 5,
+      "precio": 2.5,
+      "img": "100PF 3KV"
+    },
+    "capacitor_cerámico_221": {
+      "nombre": "Capacitor Cerámico 221 (220pf, 0.22nf, 0.00022uf) 3KV",
+      "stock": 4,
+      "precio": 2.5,
+      "img": "220PF 3KV"
+    },
+    "capacitor_cerámico_331": {
+      "nombre": "Capacitor Cerámico 331 (330pf, 0.33nf, 0.00033uf) 3KV",
+      "stock": 10,
+      "precio": 2.5,
+      "img": "330PF 3KV"
+    },
+    "capacitor_cerámico_de": {
+      "nombre": "Capacitor Cerámico de Alto Voltaje 471 (470pf, 0.47nf, 0.00047uf) 1KV",
+      "stock": 20,
+      "precio": 2.5,
+      "img": "CAP-470PF 1KV"
+    },
+    "capacitor_cerámico_103": {
+      "nombre": "Capacitor Cerámico 103 (10000pf, 10nf, 0.01uf) 3KV",
+      "stock": 6,
+      "precio": 2.5,
+      "img": "cerámico 103 (100pf, 0.1nf, 0.0001uf) 3KV"
+    },
+    "capacitor_cerámico_222": {
+      "nombre": "Capacitor Cerámico 222 (2200pf, 2.2nf, 0.0022uf) 3KV",
+      "stock": 0,
+      "precio": 2.5,
+      "img": "2200PF 3KV"
+    },
+    "capacitor_cerámico_332": {
+      "nombre": "Capacitor Cerámico 332 (3300pf, 3.3nf, 0.0033uf) 3KV",
+      "stock": 0,
+      "precio": 2.5,
+      "img": "3300PF 3KV"
+    },
+    "capacitor_cerámico_472": {
+      "nombre": "Capacitor Cerámico 472 (4700pf, 4.7nf, 0.0047uf) 3KV",
+      "stock": 5,
+      "precio": 2.5,
+      "img": "4700PF 3KV"
+    },
+    "capacitor_cerámico_56pf": {
+      "nombre": "Capacitor Cerámico 56pf 3KV",
+      "stock": 10,
+      "precio": 2.5,
+      "img": "56PF 3KV"
+    },
+    "capacitor_cerámico_1000pf": {
+      "nombre": "Capacitor Cerámico 1000pf, 1nf, 0.001uf, 3KV, 102",
+      "stock": 5,
+      "precio": 2.5,
+      "img": "1000PF 3KV"
+    },
+    "10pf_50v": {
+      "nombre": "Capacitor Cerámico Monolítico 100, 10pf 50V",
+      "stock": 13,
+      "precio": 1.5,
+      "img": "CAPMON-10PF"
+    },
+    "22pf_50v": {
+      "nombre": "Capacitor Cerámico Monolítico 22pf 50V",
+      "stock": 60,
+      "precio": 1.5,
+      "img": "CAPMON-22PF"
+    },
+    "30pf_50v": {
+      "nombre": "Capacitor Cerámico Monolítico 330, 30pf 50V",
+      "stock": 16,
+      "precio": 1.5,
+      "img": "CAPMON-30PF"
+    },
+    "capacitor_cerámico_monolítico": {
+      "nombre": "Capacitor Cerámico Monolítico 470 50V",
+      "stock": 56,
+      "precio": 1.5,
+      "img": "CAPMON-47PF"
+    },
+    "100pf_50v": {
+      "nombre": "Capacitor Cerámico Monolítico 101 (100pf, 0.1nf, 0.0001uf) 50V",
+      "stock": 11,
+      "precio": 1.5,
+      "img": "CAPMON-100PF"
+    },
+    "220pf_50v": {
+      "nombre": "Capacitor Cerámico Monolítico 221 (220pf, 0.22nf, 0.00022uf) 50V",
+      "stock": 7,
+      "precio": 1.5,
+      "img": "CAPMON-220PF"
+    },
+    "330pf_50v": {
+      "nombre": "Capacitor Cerámico Monolítico 331 (330pf, 0.33nf, 0.00033uf) 50V",
+      "stock": 9,
+      "precio": 1.5,
+      "img": "CAPMON-330PF"
+    },
+    "470pf_50v": {
+      "nombre": "Capacitor Cerámico Monolítico 471 (470pf, 0.47nf, 0.00047uf) 50V",
+      "stock": 12,
+      "precio": 1.5,
+      "img": "CAPMON-470PF"
+    },
+    "1000pf_50v": {
+      "nombre": "Capacitor Cerámico Monolítico 102 (1000pf, 1nf, 0.001uf) 50V",
+      "stock": 4,
+      "precio": 1.5,
+      "img": "CAPMON-1000PF"
+    }
+  },
+  "leds": {
+    "tira_de_luces": {
+      "nombre": "Tira de Luces Led para Cultivo de Plantas, 2835 de 5 mts, no Impermeable, 5VDC",
+      "stock": 1,
+      "precio": 110.0,
+      "img": "TR-LED PLT"
+    },
+    "tercera_mano_con": {
+      "nombre": "Tercera Mano con Lupa + Soporte para Cautín y Leds, TE-801",
+      "stock": 27,
+      "precio": 120.0,
+      "img": "TE-801"
+    },
+    "probador_de_circuitos": {
+      "nombre": "Probador de Circuitos 6-12VDC con Indicador Led, ICT-115LED",
+      "stock": 6,
+      "precio": 24.0,
+      "img": "ICT-115LED"
+    },
+    "led_ultravioleta_ultrabrillante": {
+      "nombre": "Led Ultravioleta Ultrabrillante 5mm, 3.4-3.8V 20mA",
+      "stock": 656,
+      "precio": 2.5,
+      "img": "LD-UV5MM"
+    },
+    "led_bicolor_de": {
+      "nombre": "Led Bicolor de 2 Pines Difuso Niebla 5mm, 1.8-2.2V 20mA",
+      "stock": 442,
+      "precio": 2.0,
+      "img": "LD-BIC2PINES"
+    },
+    "led_de_sombrero": {
+      "nombre": "Led de Sombrero Amarillo 5mm, 1.8-2.1V 20mA",
+      "stock": 970,
+      "precio": 1.0,
+      "img": "LD-SOM5MMYE"
+    },
+    "led_rectangular_normal": {
+      "nombre": "Led Rectangular Normal Difuso Amarillo 2x5x7mm, 1.8-2.2V 20mA",
+      "stock": 866,
+      "precio": 1.5,
+      "img": "LD-RECDIFYE2X5X7MM"
+    },
+    "led_rojo_flat": {
+      "nombre": "Led Rojo Flat Ultrabrillante 5mm, 2-2.2V 20mA",
+      "stock": 960,
+      "precio": 1.5,
+      "img": "LED-FLAT5MMRDUB"
+    },
+    "led_rectangular_normal_480": {
+      "nombre": "Led Rectangular Normal Difuso Verde 2x5x7mm, 2-2.2V 20mA",
+      "stock": 873,
+      "precio": 1.5,
+      "img": "LD-RECDIFGR2X5X7MM"
+    },
+    "led_verde_difuso": {
+      "nombre": "Led Verde Difuso Niebla 5mm, 3-3.4V 20mA",
+      "stock": 918,
+      "precio": 1.5,
+      "img": "LED-DIFN5MMGR"
+    },
+    "led_de_sombrero_482": {
+      "nombre": "Led de Sombrero Verde 5mm, 3.2-3.4V 20mA",
+      "stock": 947,
+      "precio": 1.0,
+      "img": "LD-SOM5MMGR"
+    },
+    "led_naranja_flat": {
+      "nombre": "Led Naranja Flat Ultrabrillante 5mm, 3.2-3.4V 20mA",
+      "stock": 860,
+      "precio": 1.5,
+      "img": "LED-FLAT5MMORUB"
+    },
+    "led_rectangular_normal_484": {
+      "nombre": "Led Rectangular Normal Difuso Blanco 2x5x7mm, 3.2-3.4V 20mA",
+      "stock": 926,
+      "precio": 1.5,
+      "img": "LD-RECDIFWH2X5X7MM"
+    },
+    "led_blanco_flat": {
+      "nombre": "Led Blanco Flat Ultrabrillante 5mm, 3.2-3.4V 20mA",
+      "stock": 875,
+      "precio": 1.5,
+      "img": "LED-FLAT5MMWHUB"
+    },
+    "led_azul_flat": {
+      "nombre": "Led Azul Flat Ultrabrillante 5mm, 3.2-3.4V 20mA",
+      "stock": 974,
+      "precio": 1.5,
+      "img": "LED-FLAT5MMBLUB"
+    },
+    "led_verde_flat": {
+      "nombre": "Led Verde Flat Ultrabrillante 5mm, 3.2-3.4V 20mA",
+      "stock": 956,
+      "precio": 1.5,
+      "img": "LED-FLAT5MMGRUB"
+    },
+    "led_amarillo_flat": {
+      "nombre": "Led Amarillo Flat Ultrabrillante 5mm, 3.2-3.4V 20mA",
+      "stock": 945,
+      "precio": 1.5,
+      "img": "LED-FLAT5MMYEUB"
+    },
+    "led_amarillo_difuso": {
+      "nombre": "Led Amarillo Difuso Niebla 5mm, 1.8-2.2V 20mA",
+      "stock": 894,
+      "precio": 1.5,
+      "img": "LD-YEDN5MM"
+    },
+    "led_normal_difuso": {
+      "nombre": "Led Normal Difuso Naranja 5mm, 2-2.2V 20mA",
+      "stock": 267,
+      "precio": 0.75,
+      "img": "LD-OR NOR5MM"
+    },
+    "led_normal_difuso_491": {
+      "nombre": "Led Normal Difuso Naranja 3mm, 2-2.2V 20mA",
+      "stock": 910,
+      "precio": 0.75,
+      "img": "LD-NOR3MMOR"
+    },
+    "led_rectangular_normal_492": {
+      "nombre": "Led Rectangular Normal Difuso Rojo 2x5x7mm, 2-2.2V 20mA",
+      "stock": 718,
+      "precio": 1.5,
+      "img": "LD-RECDIFRD2X5X7MM"
+    },
+    "led_blanco_difuso": {
+      "nombre": "Led Blanco Difuso Niebla 5mm, 3.2-3.4V 20mA",
+      "stock": 990,
+      "precio": 1.5,
+      "img": "LD-WHDN5MM"
+    },
+    "led_blanco_ultrabrillante": {
+      "nombre": "Led Blanco Ultrabrillante 3mm, 3.2-3.4V 20mA",
+      "stock": 171,
+      "precio": 1.0,
+      "img": "LD-WHUB3MM"
+    },
+    "led_rojo_ultrabrillante": {
+      "nombre": "Led Rojo Ultrabrillante 8mm, 2-2.2V 20mA",
+      "stock": 181,
+      "precio": 3.0,
+      "img": "LD-RDUB8MM"
+    },
+    "led_de_sombrero_496": {
+      "nombre": "Led de Sombrero Blanco Cálido 8mm, 3.2V-3.4V 20mA",
+      "stock": 480,
+      "precio": 3.0,
+      "img": "LD-SOM8MMWHC"
+    },
+    "led_smd_de": {
+      "nombre": "Led SMD de 30-34VDC, 4800-5000LM, 50W",
+      "stock": 50,
+      "precio": 70.0,
+      "img": "SMD-50W 30-34VDC"
+    },
+    "led_smd_rojo": {
+      "nombre": "LED SMD Rojo 0603 1.8-2.2V, 20mA",
+      "stock": 85,
+      "precio": 1.0,
+      "img": "SMD 0603-RD"
+    },
+    "led_smd_amarillo": {
+      "nombre": "LED SMD Amarillo 0603 1.8-2.2V, 20mA",
+      "stock": 98,
+      "precio": 1.0,
+      "img": "SMD 0603-YE"
+    },
+    "led_smd_verde": {
+      "nombre": "LED SMD Verde 0603 1.8-2.2V, 20mA",
+      "stock": 29,
+      "precio": 1.0,
+      "img": "SMD 0603-GR"
+    },
+    "led_smd_blanco": {
+      "nombre": "LED SMD Blanco 0603 3-3.4V, 20mA",
+      "stock": 84,
+      "precio": 1.0,
+      "img": "SMD 0603-WH"
+    },
+    "led_smd_rojo_502": {
+      "nombre": "LED SMD Rojo 0805 1.8-2.2V, 20mA",
+      "stock": 25,
+      "precio": 1.0,
+      "img": "SMD 0805-RD"
+    },
+    "led_smd_amarillo_503": {
+      "nombre": "LED SMD Amarillo 0805 1.8-2.2V, 20mA",
+      "stock": 99,
+      "precio": 1.0,
+      "img": "SMD 0805-YE"
+    },
+    "led_smd_verde_504": {
+      "nombre": "LED SMD Verde 0805 1.8-2.2V, 20mA",
+      "stock": 91,
+      "precio": 1.0,
+      "img": "SMD 0805-GR"
+    },
+    "led_smd_blanco_505": {
+      "nombre": "LED SMD Blanco 0805 3-3.4V, 20mA",
+      "stock": 76,
+      "precio": 1.0,
+      "img": "SMD 0805-WH"
+    },
+    "led_smd_azul": {
+      "nombre": "LED SMD Azul 0805 3-3.4V, 20mA",
+      "stock": 87,
+      "precio": 1.0,
+      "img": "SMD 0805-BL"
+    },
+    "led_rgb_2": {
+      "nombre": "Led RGB 2 Pines Flash Rápido 10mm",
+      "stock": 20,
+      "precio": 5.0,
+      "img": "DL1801"
+    },
+    "lámpara_de_cabeza": {
+      "nombre": "Lámpara de Cabeza con 3 Lupas Espejo y Led, MG81007-C",
+      "stock": 0,
+      "precio": 99.0,
+      "img": "MG81007-C"
+    },
+    "lámpara_de_cabeza_510": {
+      "nombre": "Lámpara de Cabeza con 5 Lupas Espejo y 2 Led, MG81001-H",
+      "stock": 3,
+      "precio": 260.0,
+      "img": "MG81001-H"
+    },
+    "cinta_led_5050": {
+      "nombre": "Cinta Led 5050 Neón Flexible 5 mts 12VDC, Blanco Cálido (No Incluye Fuente)",
+      "stock": 0,
+      "precio": 125.0,
+      "img": "RDT-D003-HJG"
+    },
+    "led_smd_verde_512": {
+      "nombre": "LED SMD Verde 1206 1.8-2.2V, 20mA",
+      "stock": 8,
+      "precio": 1.0,
+      "img": "SMD 1206-GR"
+    },
+    "led_smd_blanco_513": {
+      "nombre": "LED SMD Blanco 1206 3-3.4V, 20mA",
+      "stock": 61,
+      "precio": 1.0,
+      "img": "SMD 1206-WH"
+    },
+    "led_smd_azul_514": {
+      "nombre": "LED SMD Azul 1206 3-3.4V, 20mA",
+      "stock": 42,
+      "precio": 1.0,
+      "img": "SMD 1206-BL"
+    },
+    "led_smd_rojo_515": {
+      "nombre": "LED SMD Rojo 1206, 2-2.2V 20mA",
+      "stock": 44,
+      "precio": 1.0,
+      "img": "SMD 1206-RD"
+    },
+    "led_de_sombrero_516": {
+      "nombre": "Led de Sombrero Blanco 8mm, 3.2-3.4V 20mA",
+      "stock": 53,
+      "precio": 3.0,
+      "img": "LD-SOM8MMWHF"
+    },
+    "tira_de_led": {
+      "nombre": "Tira de Led 3528 de 30 cm RGB Impermeable 12V",
+      "stock": 2,
+      "precio": 18.0,
+      "img": "TIRA 30 CM#13675"
+    },
+    "led_azul_ultrabrillante": {
+      "nombre": "Led Azul Ultrabrillante 10mm, 3.2-3.4V 20mA",
+      "stock": 24,
+      "precio": 4.0,
+      "img": "LD1206-10MMAZUB"
+    },
+    "circuito_integrado_max7219": {
+      "nombre": "Circuito Integrado MAX7219 Controlador 64 Led",
+      "stock": 41,
+      "precio": 17.0,
+      "img": "CI-MAX7219"
+    },
+    "led_smd_de_520": {
+      "nombre": "Led SMD de 9-12VDC, 800-900LM, 10W",
+      "stock": 96,
+      "precio": 15.0,
+      "img": "LD-SMD10W"
+    },
+    "led_smd_verde_521": {
+      "nombre": "LED SMD Verde 3528 3.2-3.8V 20mA",
+      "stock": 26,
+      "precio": 2.0,
+      "img": "LD-SMD 3528 GR"
+    },
+    "led_smd_rojo_522": {
+      "nombre": "LED SMD Rojo 3528 1.8-2.2 20mA",
+      "stock": 7,
+      "precio": 2.0,
+      "img": "LD-SMD 3528 RD"
+    },
+    "led_smd_blanco_523": {
+      "nombre": "LED SMD Blanco 5050",
+      "stock": 1007,
+      "precio": 2.0,
+      "img": "LD-SMD 5050"
+    },
+    "led_smd_amarillo_524": {
+      "nombre": "LED SMD Amarillo 1206 1.8-2.2V, 20mA",
+      "stock": 138,
+      "precio": 1.0,
+      "img": "SMD 1206-YE"
+    },
+    "led_rgb_2_525": {
+      "nombre": "Led RGB 2 Pines Flash Lento 5mm",
+      "stock": 1805,
+      "precio": 3.0,
+      "img": "FLASH-LENTO5MM"
+    },
+    "led_infrarrojo_emisor": {
+      "nombre": "Led Infrarrojo Emisor 5mm Fotodiodo, 3-3.2V 20mA",
+      "stock": 418,
+      "precio": 2.5,
+      "img": "LD-IR EMISOR 5MM"
+    },
+    "led_bicolor_rojo": {
+      "nombre": "Led Bicolor Rojo y Verde Cátodo Común",
+      "stock": 1965,
+      "precio": 2.5,
+      "img": "LD-BICOLOR 3P CATODO"
+    },
+    "led_de_sombrero_528": {
+      "nombre": "Led de Sombrero Rojo 8mm, 2-2.2V 20mA",
+      "stock": 22,
+      "precio": 3.0,
+      "img": "LD-SOM8MMRD"
+    },
+    "led_de_sombrero_529": {
+      "nombre": "Led de Sombrero Verde 8mm, 3.2-3.4V 20mA",
+      "stock": 56,
+      "precio": 3.0,
+      "img": "LD-SOM8MMGR"
+    },
+    "led_de_sombrero_530": {
+      "nombre": "Led de Sombrero Ultravioleta 5mm, 3V-3.2V 20mA",
+      "stock": 898,
+      "precio": 2.5,
+      "img": "LD-SOM5MMVIO"
+    },
+    "led_rojo_flat_531": {
+      "nombre": "Led Rojo Flat Difuso 5mm 1.8-2.2V/20mA",
+      "stock": 88,
+      "precio": 2.0,
+      "img": "ROJOFLAT5MM#16376"
+    },
+    "led_tricolor_5mm": {
+      "nombre": "Led Tricolor 5mm RGB Ultrabrillante Ánodo Común",
+      "stock": 1661,
+      "precio": 4.0,
+      "img": "RGB5MM-ANODO"
+    },
+    "led_rosa_ultrabrillante": {
+      "nombre": "Led Rosa Ultrabrillante 5mm, 3.2-3.4V 20mA",
+      "stock": 593,
+      "precio": 1.5,
+      "img": "LD-PKUB5MM"
+    },
+    "led_de_sombrero_534": {
+      "nombre": "Led de Sombrero Rojo 5mm, 2-2.2V 20mA",
+      "stock": 987,
+      "precio": 1.0,
+      "img": "LD-SOM5MMRD"
+    },
+    "led_normal_difuso_535": {
+      "nombre": "Led Normal Difuso Azul 3mm, 3.2-3.4V 20mA",
+      "stock": 780,
+      "precio": 0.75,
+      "img": "LD-3MMBLNOR"
+    },
+    "led_rojo_ultrabrillante_536": {
+      "nombre": "Led Rojo Ultrabrillante 5mm, 2-2.2V 20mA",
+      "stock": 8982,
+      "precio": 1.0,
+      "img": "LD-RDUB5MM"
+    },
+    "led_verde_ultrabrillante": {
+      "nombre": "Led Verde Ultrabrillante 5mm, 3.2-3.4V 20mA",
+      "stock": 11647,
+      "precio": 1.0,
+      "img": "LD-GRUB5MM"
+    },
+    "led_azul_difuso": {
+      "nombre": "Led Azul Difuso Niebla 5mm, 3-3.4V 20mA",
+      "stock": 831,
+      "precio": 1.5,
+      "img": "DIFUSOAZUL/5MM"
+    },
+    "led_normal_difuso_539": {
+      "nombre": "Led Normal Difuso Rojo 5mm, 2-2.2V 20mA",
+      "stock": 311,
+      "precio": 0.75,
+      "img": "LD-RD NOR5MM"
+    },
+    "led_rojo_difuso": {
+      "nombre": "Led Rojo Difuso Niebla 5mm, 2-2.2V 20mA",
+      "stock": 852,
+      "precio": 1.5,
+      "img": "DIFUSOROJO/5MM#16385"
+    },
+    "led_de_sombrero_541": {
+      "nombre": "Led de Sombrero Blanco 5mm, 3.2-3.4V 20mA",
+      "stock": 0,
+      "precio": 1.0,
+      "img": "LD-SOM5MMWH"
+    },
+    "led_amarillo_ultrabrillante": {
+      "nombre": "Led Amarillo Ultrabrillante 5mm, 3.2-3.4V 20mA",
+      "stock": 12281,
+      "precio": 1.0,
+      "img": "LD-AMUB5MM"
+    },
+    "led_blanco_ultrabrillante_543": {
+      "nombre": "Led Blanco Ultrabrillante 5mm, 3.2-3.4V 20mA",
+      "stock": 15251,
+      "precio": 1.0,
+      "img": "LD-BLUB5MM"
+    },
+    "led_normal_difuso_544": {
+      "nombre": "Led Normal Difuso Verde 5mm, 2-2.2V 20mA",
+      "stock": 1598,
+      "precio": 0.75,
+      "img": "LD-GR NOR5MM"
+    },
+    "matriz_led_rojo": {
+      "nombre": "Matriz LED Rojo 8X8, 6X6 CM",
+      "stock": 14,
+      "precio": 35.0,
+      "img": "MT-8X8 6 CM"
+    },
+    "led_de_sombrero_551": {
+      "nombre": "Led de Sombrero Azul 5mm, 3-3.2V 20mA",
+      "stock": 1086,
+      "precio": 1.0,
+      "img": "LD-SOM5MMBL"
+    },
+    "led_verde_ultrabrillante_552": {
+      "nombre": "Led Verde Ultrabrillante 10mm, 3.2-3.8V 20mA",
+      "stock": 0,
+      "precio": 4.0,
+      "img": "LD1205-10MMGNUB"
+    },
+    "display_matriz_led": {
+      "nombre": "Display Matriz LED Bicolor 5X8, 4X6 cm",
+      "stock": 2,
+      "precio": 15.0,
+      "img": "MATRIZ-LD5X8"
+    },
+    "led_azul_ultrabrillante_555": {
+      "nombre": "Led Azul Ultrabrillante 5mm, 3.2-3.4V 20mA",
+      "stock": 10022,
+      "precio": 1.0,
+      "img": "LZ-UBAZ5MM"
+    },
+    "led_normal_difuso_556": {
+      "nombre": "Led Normal Difuso Azul 5mm, 3-3.2V 20mA",
+      "stock": 1255,
+      "precio": 0.75,
+      "img": "LD-BL NOR5MM"
+    },
+    "led_normal_difuso_557": {
+      "nombre": "Led Normal Difuso Amarillo 3mm, 1.8-2.2 20mA",
+      "stock": 1273,
+      "precio": 0.75,
+      "img": "LD-3MMYENOR"
+    },
+    "led_normal_difuso_558": {
+      "nombre": "Led Normal Difuso Rojo 3mm, 2-2.2V 20mA",
+      "stock": 170,
+      "precio": 0.75,
+      "img": "LD-3MMRDNOR"
+    },
+    "led_normal_difuso_559": {
+      "nombre": "Led Normal Difuso Verde 3mm, 2-2.2V 20mA",
+      "stock": 376,
+      "precio": 0.75,
+      "img": "LD-3MMGRNOGR"
+    },
+    "led_normal_difuso_561": {
+      "nombre": "Led Normal Difuso Amarillo 5mm, 1.8-2.2V 20mA",
+      "stock": 917,
+      "precio": 0.75,
+      "img": "LD-YE NOR5MM"
+    },
+    "led_rgb_2_562": {
+      "nombre": "Led RGB 2 Pines Flash Rápido 5mm",
+      "stock": 1921,
+      "precio": 3.0,
+      "img": "FLASH-RÁPIDO5MM"
+    },
+    "pantalla_oled_128x64": {
+      "nombre": "Pantalla Oled 128x64 0.96\" SSD1306 I2C",
+      "stock": 41,
+      "precio": 70.0,
+      "img": "PTL-OLED 0.96 SSD1306"
+    },
+    "matriz_led_rgb": {
+      "nombre": "Matriz LED RGB 8X8, 6X6 CM",
+      "stock": 7,
+      "precio": 105.0,
+      "img": "MT-RGB 6X6CM"
+    },
+    "disipador_de_calor": {
+      "nombre": "Disipador de Calor para LED 1W, 3W y 5W",
+      "stock": 92,
+      "precio": 4.0,
+      "img": "DISP-20X1.5MM LD"
+    },
+    "led_smd_blanco_570": {
+      "nombre": "Led SMD Blanco Cálido 8000-9000LM, 30-34VDC, 100W, 3000mA",
+      "stock": 50,
+      "precio": 80.0,
+      "img": "SMD-100W 30-34VDC"
+    },
+    "linterna_recargable_de": {
+      "nombre": "Linterna Recargable de Led, 21 Lúmenes",
+      "stock": 0,
+      "precio": 25.0,
+      "img": "LINT-41010"
+    },
+    "led_smd_color": {
+      "nombre": "Led SMD Color Verde de 1W, 3.4-3.8VDC con Disipador de Calor de 20mm",
+      "stock": 33,
+      "precio": 8.0,
+      "img": "LD-SMD 1W GR"
+    },
+    "led_smd_color_574": {
+      "nombre": "Led SMD Color Rojo de 1W, 2.2-2.8VDC con Disipador de Calor de 20mm",
+      "stock": 37,
+      "precio": 8.0,
+      "img": "LD-SMD 1W RD"
+    },
+    "led_smd_color_575": {
+      "nombre": "Led SMD Color Azul de 1W, 3.6-3.8VDC con Disipador de Calor de 20mm",
+      "stock": 35,
+      "precio": 8.0,
+      "img": "LD-SMD 1W BL"
+    },
+    "matriz_led_rgb_576": {
+      "nombre": "Matriz Led RGB NeoPixel 8×8 WS2812",
+      "stock": 17,
+      "precio": 65.0,
+      "img": "MTZ-NEO 8X8 WS2812"
+    },
+    "pantalla_oled_091": {
+      "nombre": "Pantalla Oled 0.91\" SSD1306, Color Azul, 128X32",
+      "stock": 0,
+      "precio": 45.0,
+      "img": "PTL-OLED 0.91 SSD1306"
+    },
+    "bombilla_foco_led": {
+      "nombre": "Bombilla / Foco LED Inteligente 9W E27 WiFi RGB 800 Lúmenes",
+      "stock": 6,
+      "precio": 99.0,
+      "img": "BOMBILLA WIFI"
+    },
+    "led_rgb_5050": {
+      "nombre": "Led RGB 5050, WS2812",
+      "stock": 20,
+      "precio": 3.0,
+      "img": "LD-WS2812 RGB"
+    },
+    "lampara_led_solar": {
+      "nombre": "Lampara Led Solar de 400W para Exteriores con Control Remoto",
+      "stock": 0,
+      "precio": 325.0,
+      "img": "ZW-80-400W"
+    },
+    "led_normal_difuso_581": {
+      "nombre": "Led Normal Difuso Azul 10mm, 3-3.2V 20mA",
+      "stock": 18,
+      "precio": 4.0,
+      "img": "LD1106-10MM BL"
+    },
+    "led_smd_1w": {
+      "nombre": "Led SMD 1W, 3.4-3.8VDC, Color Blanco Frío",
+      "stock": 538,
+      "precio": 5.0,
+      "img": "LED-100-120LM1W"
+    },
+    "led_tricolor_5mm_583": {
+      "nombre": "Led Tricolor 5mm RGB Ultrabrillante Cátodo Común",
+      "stock": 1252,
+      "precio": 4.0,
+      "img": "RGB5MM-CATODO"
+    },
+    "panel_de_20": {
+      "nombre": "Panel de 20 Luces LED Blanco Frío 5730, 5VDC 430mAh~470mAh, Micro USB",
+      "stock": 18,
+      "precio": 45.0,
+      "img": "PANEL-20 LED 5730"
+    },
+    "ventilador_de_doble": {
+      "nombre": "Ventilador de Doble Apertura para Gabinete Gamer con Leds Purpura 120X120X25mm",
+      "stock": 4,
+      "precio": 160.0,
+      "img": "VENT-PURDZ47503/3D15040401"
+    },
+    "ventilador_de_doble_587": {
+      "nombre": "Ventilador de Doble Apertura para Gabinete Gamer con Leds Azules 120X120X25mm",
+      "stock": 0,
+      "precio": 160.0,
+      "img": "VENT-PURDZ47504/3M09020505"
+    },
+    "ventilador_transparente_para": {
+      "nombre": "Ventilador Transparente para Gabinete Gamer con Leds Rojos 120X120X25mm",
+      "stock": 3,
+      "precio": 85.0,
+      "img": "VENT-RJZB243603/3P16030103"
+    },
+    "bombilla_foco_led_589": {
+      "nombre": "Bombilla / Foco Led 12W, 900 Lúmenes",
+      "stock": 8,
+      "precio": 15.0,
+      "img": "CLA012-12W"
+    },
+    "bombilla_foco_led_590": {
+      "nombre": "Bombilla / Foco Led 9W, 710 Lúmenes",
+      "stock": 36,
+      "precio": 12.0,
+      "img": "CLA009"
+    },
+    "ventilador_de_doble_591": {
+      "nombre": "Ventilador de Doble Apertura para Gabinete Gamer con Leds Blancos 120X120X25mm",
+      "stock": 2,
+      "precio": 160.0,
+      "img": "VENT-BLDZ47500/3A38040305"
+    },
+    "ventilador_de_doble_592": {
+      "nombre": "Ventilador de Doble Apertura para Gabinete Gamer con Leds RGB 120X120X25mm",
+      "stock": 4,
+      "precio": 190.0,
+      "img": "VENT-RGBDZ"
+    },
+    "tercera_mano_con_593": {
+      "nombre": "Tercera Mano con Lupa Profesional Multifuncional con Luz Led TE-803, Color Negro",
+      "stock": 2,
+      "precio": 380.0,
+      "img": "TH-7026 TE-803"
+    },
+    "mouse_gamer_con": {
+      "nombre": "Mouse Gamer Con Leds, 800-3200DPI",
+      "stock": 1,
+      "precio": 85.0,
+      "img": "MO-AM07"
+    },
+    "linterna_led_para": {
+      "nombre": "Linterna Led para Cabeza, 100 Lúmenes, de 3 pilas AAA, Pretul",
+      "stock": 16,
+      "precio": 40.0,
+      "img": "LT-27083"
+    },
+    "tira_de_luces_597": {
+      "nombre": "Tira de Luces Led para Cultivo de Plantas, 2835 de 50 cm, No Impermeable, con Puerto de Alimentación USB 5VDC",
+      "stock": 0,
+      "precio": 60.0,
+      "img": "B6-F2-05"
+    },
+    "dimmer_de_aluminio": {
+      "nombre": "Dimmer de Aluminio para Tiras Led 12V-24V, 30A",
+      "stock": 30,
+      "precio": 175.0,
+      "img": "DIMMER-12V-24V 30A"
+    },
+    "led_smd_rosado": {
+      "nombre": "LED SMD Rosado 1210 3-3.2V 20mA",
+      "stock": 1,
+      "precio": 2.0,
+      "img": "SMD 1210 ROSA"
+    },
+    "led_smd_amarillo_600": {
+      "nombre": "LED SMD Amarillo 3528 1.8-2.2V 20mA",
+      "stock": 18,
+      "precio": 2.0,
+      "img": "LD-SMD 3528 YE"
+    },
+    "led_smd_blanco_601": {
+      "nombre": "Led SMD Blanco 3528, 3-3.4V 20mA",
+      "stock": 952,
+      "precio": 2.0,
+      "img": "LD-SMD3528 WH"
+    },
+    "led_smd_azul_602": {
+      "nombre": "LED SMD Azul 3528 1.8-3.2V 20mA",
+      "stock": 6,
+      "precio": 2.0,
+      "img": "LD-SMD 3528 AZ"
+    },
+    "tira_de_luces_603": {
+      "nombre": "Tira de Luces Led RGB Inteligentes 5050, 5 mts, no Impermeable con Control Remoto de 24 Teclas, Compatible con Alexa y Google Home",
+      "stock": 1,
+      "precio": 280.0,
+      "img": "X002BNYA3X"
+    },
+    "switch_para_luces": {
+      "nombre": "Switch para Luces Antiniebla de 4 Pines, Indicador Led Rojo, 12VDC 35A",
+      "stock": 25,
+      "precio": 20.0,
+      "img": "SW-158RD"
+    },
+    "switch_para_luces_605": {
+      "nombre": "Switch para Luces Antiniebla de 4 Pines, Indicador Led Azul, 12VDC 35A",
+      "stock": 19,
+      "precio": 20.0,
+      "img": "SW-158BL"
+    },
+    "led_normal_difuso_606": {
+      "nombre": "Led Normal Difuso Rojo 10mm, 2-2.2V 20mA",
+      "stock": 12,
+      "precio": 4.0,
+      "img": "LD1102-10MM RD"
+    },
+    "led_rojo_intermitente": {
+      "nombre": "Led Rojo Intermitente Ultrabrillante 10mm, 2-2.2V 20mA",
+      "stock": 0,
+      "precio": 6.5,
+      "img": "LD1702-10MM RDIN"
+    },
+    "led_normal_difuso_608": {
+      "nombre": "Led Normal Difuso Amarillo 10mm, 1.8-2.2V 20mA",
+      "stock": 13,
+      "precio": 4.0,
+      "img": "LD1004-10MM YL"
+    },
+    "led_infrarrojo_emisor_609": {
+      "nombre": "Led Infrarrojo Emisor 3mm Fotodiodo, 3-3.2V 20mA",
+      "stock": 818,
+      "precio": 1.5,
+      "img": "LD-IR EMISOR 3MM"
+    },
+    "led_smd_blanco_610": {
+      "nombre": "Led SMD Blanco Frío 5730 3-3.4V",
+      "stock": 81,
+      "precio": 2.0,
+      "img": "LD-SMD 5730 WH"
+    },
+    "cautín_tmc_de": {
+      "nombre": "Cautín TMC de 60W con Punta de Cerámica y Luz LED",
+      "stock": 5,
+      "precio": 149.0,
+      "img": "08756-60CL"
+    },
+    "bombilla_foco_led_612": {
+      "nombre": "Bombilla / Foco Led 15W, 710 Lúmenes",
+      "stock": 23,
+      "precio": 20.0,
+      "img": "CLA015"
+    },
+    "control_remoto_de": {
+      "nombre": "Control Remoto de 24 Teclas para Tira Led RGB de 12VDC",
+      "stock": 18,
+      "precio": 49.0,
+      "img": "CTRL-24 KEY"
+    },
+    "tira_de_luces_614": {
+      "nombre": "Tira de Luces Led Navideñas de 10 mts, con Sincronización de Música y Controlable con Aplicación Bluetooth",
+      "stock": 2,
+      "precio": 397.0,
+      "img": "B098K812H5"
+    },
+    "tira_de_luces_615": {
+      "nombre": "Tira de Luces Led RGB 5050 de 5 mts, no Impermeable, con Control Remoto de 20 Teclas",
+      "stock": 1,
+      "precio": 319.0,
+      "img": "X002LF0157"
+    },
+    "lámpara_led_de": {
+      "nombre": "Lámpara LED de Detección de Polvo para Reparación de Pantalla de Teléfono Móvil, Luz Verde",
+      "stock": 8,
+      "precio": 175.0,
+      "img": "MY-L08"
+    },
+    "lampara_de_prueba": {
+      "nombre": "Lampara de Prueba para Incubación de Huevos de 9 Leds",
+      "stock": 7,
+      "precio": 40.0,
+      "img": "LMP9L-INCUBA"
+    },
+    "led_azul_intermitente": {
+      "nombre": "Led Azul Intermitente Ultrabrillante 10mm, 3.2-3.4V 20mA",
+      "stock": 0,
+      "precio": 6.5,
+      "img": "LD1706-10MM AZIN"
+    },
+    "switch_para_luces_635": {
+      "nombre": "Switch para Luces Antiniebla de 4 Pines, Indicador Led Amarillo, 12VDC 35A",
+      "stock": 9,
+      "precio": 20.0,
+      "img": "SW-158YE"
+    },
+    "panel_de_8": {
+      "nombre": "Panel de 8 Luces LED Blanco Frío 5730, 5VDC 430mAh~470mAh, Micro USB",
+      "stock": 16,
+      "precio": 20.0,
+      "img": "PANEL-8 LED 5730"
+    },
+    "tercera_mano_con_637": {
+      "nombre": "Tercera Mano con Lupa + Soporte para Cautín con Luz Led, MG16129-A",
+      "stock": 0,
+      "precio": 185.0,
+      "img": "MG16129-A"
+    },
+    "microscopio_digital_ajustable": {
+      "nombre": "Microscopio Digital Ajustable 1600X, 2MP, 1080P, 8 LED, USB para PC y Smartphone con Puertos Micro USB y Tipo C",
+      "stock": 95,
+      "precio": 350.0,
+      "img": "MICR-POA6351340"
+    },
+    "tira_de_luces_639": {
+      "nombre": "Tira de Luces Led RGB 5050 de 5 mts, no Impermeable, con Control Remoto de 24 Teclas, con Sincronización de Música, Controlable con Aplicación Bluetooth, AB-Z837",
+      "stock": 6,
+      "precio": 215.0,
+      "img": "AB-Z837"
+    },
+    "lupa_de_mano": {
+      "nombre": "Lupa de Mano con Luz Led, 6902AB",
+      "stock": 3,
+      "precio": 65.0,
+      "img": "6902A"
+    },
+    "tira_de_luces_641": {
+      "nombre": "Tira de Luces Led RGB 5050 de 5 mts, no Impermeable, con Control Remoto de 24 Teclas, con Sincronización de Música, Controlable con Aplicación Bluetooth + WiFi, AB-Z836",
+      "stock": 1,
+      "precio": 245.0,
+      "img": "AB-Z836"
+    },
+    "interruptor_de_palanca": {
+      "nombre": "Interruptor de Palanca con Led 12VDC, Color Azul",
+      "stock": 31,
+      "precio": 12.0,
+      "img": "SW-2514BL"
+    },
+    "interruptor_de_palanca_643": {
+      "nombre": "Interruptor de Palanca con Led 12VDC, Color Rojo",
+      "stock": 16,
+      "precio": 12.0,
+      "img": "SW-2514RD"
+    },
+    "dimmer_para_tiras": {
+      "nombre": "Dimmer para Tiras Led 12V-24VDC, 8A",
+      "stock": 5,
+      "precio": 99.0,
+      "img": "DIMMER-12V-24VDC 8A"
+    },
+    "microscopio_digital_ajustable_645": {
+      "nombre": "Microscopio Digital Ajustable 1600X, 2MP, 1080P, 8 LED, USB para PC y Smartphone + Adaptadores Micro USB y Tipo C",
+      "stock": 19,
+      "precio": 325.0,
+      "img": "MICR-POA6351340 + ADPS"
+    },
+    "led_rojo_smd": {
+      "nombre": "Led Rojo SMD 50-60LM 350mAh 2-2.4V 1W",
+      "stock": 6,
+      "precio": 10.0,
+      "img": "LED-1W RD"
+    },
+    "led_amarillo_smd": {
+      "nombre": "Led Amarillo SMD 55LM 350mAh 2.2V 1W",
+      "stock": 6,
+      "precio": 11.0,
+      "img": "LED-1W YE"
+    },
+    "probador_para_tiras": {
+      "nombre": "Probador para Tiras LED de TV 0-300V, UNI-T UT659A",
+      "stock": 2,
+      "precio": 645.0,
+      "img": "UNI-T UT659A"
+    },
+    "switch_para_luces_649": {
+      "nombre": "Switch para Luces Antiniebla de 4 Pines, Indicador Led Verde, 12VDC 35A",
+      "stock": 23,
+      "precio": 20.0,
+      "img": "SW-158GR"
+    },
+    "lupa_con_5": {
+      "nombre": "Lupa con 5 Led y Detector de Billetes Falsos",
+      "stock": 14,
+      "precio": 30.0,
+      "img": "NK-072"
+    },
+    "lámpara_con_lupa": {
+      "nombre": "Lámpara con Lupa Led para Lectura y Reparación Electrónica, A808",
+      "stock": 12,
+      "precio": 199.0,
+      "img": "KS-9012"
+    },
+    "micro_generador_dinamo": {
+      "nombre": "Micro Generador / Dinamo Turbina Eólica, Trifásico sin Hélices con Luz Led",
+      "stock": 0,
+      "precio": 135.0,
+      "img": "GEN-TRIF"
+    },
+    "led_normal_difuso_655": {
+      "nombre": "Led Normal Difuso Verde 10mm, 2-2.2V 20mA",
+      "stock": 40,
+      "precio": 4.0,
+      "img": "DL1105-GR"
+    },
+    "tira_de_luces_657": {
+      "nombre": "Tira de Luces Led RGB 5050 de 5 mts, No Impermeable, con Control Remoto de 44 Teclas",
+      "stock": 9,
+      "precio": 125.0,
+      "img": "TRLD-5050 5MTS"
+    },
+    "lupa_de_mano_658": {
+      "nombre": "Lupa de Mano con Luz Led 3X, 65MM, MG6B-4A",
+      "stock": 4,
+      "precio": 45.0,
+      "img": "MG6B-4A"
+    },
+    "lupa_flexible_de": {
+      "nombre": "Lupa Flexible de 5X para Escritorio, con Iluminación LED y Alimentación USB, para Reparación",
+      "stock": 0,
+      "precio": 299.0,
+      "img": "LAMP-ESC5X"
+    },
+    "cámara_ip_360": {
+      "nombre": "Cámara IP 360 Con Audio Bidireccional Y Visión Nocturna Infraroja Y Led, JT-8170QJ",
+      "stock": 0,
+      "precio": 375.0,
+      "img": "JT-8170QJ"
+    },
+    "anillo_neopixel_12": {
+      "nombre": "Anillo Neopixel 12 Bits, Led RGB 5050, WS2812 con Cable",
+      "stock": 2,
+      "precio": 45.0,
+      "img": "AN-NEO 12BITS CBL"
+    },
+    "arrancador_para_auto": {
+      "nombre": "Arrancador para Auto Compacto, Power Bank y Linterna LED",
+      "stock": 1,
+      "precio": 650.0,
+      "img": "MOV-123"
+    },
+    "anillo_neopixel_8": {
+      "nombre": "Anillo Neopixel 8 Bits, Led RGB 5050, WS2812",
+      "stock": 12,
+      "precio": 20.0,
+      "img": "AN-NEO 8BITS"
+    },
+    "anillo_neopixel_16": {
+      "nombre": "Anillo Neopixel 16 Bits, Led RGB 5050, WS2812",
+      "stock": 24,
+      "precio": 45.0,
+      "img": "AN-NEO 16BITS"
+    },
+    "circuito_integrado_max7219_673": {
+      "nombre": "Circuito Integrado MAX7219 Controlador 64 Led",
+      "stock": 41,
+      "precio": 17.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/13744-5.jpg"
+    }
+  },
+  "integrados": {
+    "circuito_integrado_monolítico": {
+      "nombre": "Circuito Integrado Monolítico TDA1675A",
+      "stock": 10,
+      "precio": 35.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2022/07/TDA.png"
+    },
+    "circuito_integrado_uln2803apg": {
+      "nombre": "Circuito Integrado ULN2803APG",
+      "stock": 35,
+      "precio": 7.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/uln2803.jpg"
+    },
+    "circuito_integrado_cd40106": {
+      "nombre": "Circuito Integrado CD40106 CMOS Seis Inversores Hex Schmitt Trigger",
+      "stock": 15,
+      "precio": 8.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/13749-5.jpg"
+    },
+    "circuito_integrado_cmos": {
+      "nombre": "Circuito Integrado CMOS  Demultiplexor 8 Canales CD4051BE",
+      "stock": 22,
+      "precio": 6.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/13761-5.jpg"
+    },
+    "circuito_integrado_decodificador": {
+      "nombre": "Circuito Integrado Decodificador BCD CD4543B CMOS",
+      "stock": 9,
+      "precio": 13.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/16DIP-1.png"
+    },
+    "circuito_integrado_multivibrador": {
+      "nombre": "Circuito Integrado Multivibrador Monoestable CD4047BE CMOS",
+      "stock": 25,
+      "precio": 10.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/14DIP-1.png"
+    },
+    "circuito_integrado_74ls273": {
+      "nombre": "Circuito Integrado 74LS273 Ocho Flip-flop tipo D TTL",
+      "stock": 47,
+      "precio": 12.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/13777-5.jpg"
+    },
+    "circuito_integrado_cmos_679": {
+      "nombre": "Circuito Integrado CMOS Quad NAND Schmit Trigger CD4093B",
+      "stock": 3,
+      "precio": 9.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/CI14DIP.png"
+    },
+    "circuito_integrado_dual": {
+      "nombre": "Circuito Integrado Dual Flip-Flop Tipo D, CD4013B CMOS",
+      "stock": 6,
+      "precio": 7.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/14DIP-1.png"
+    },
+    "circuito_integrado_dual_681": {
+      "nombre": "Circuito Integrado Dual Flip-Flop Tipo J-K, 74LS73 TTL",
+      "stock": 9,
+      "precio": 15.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/14DIP-1.png"
+    },
+    "circuito_integrado_74ls74": {
+      "nombre": "Circuito Integrado 74LS74 Flip Flop Tipo D TTL",
+      "stock": 10,
+      "precio": 10.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/7474A.png"
+    },
+    "circuito_integrado_temporizador": {
+      "nombre": "Circuito Integrado Temporizador NE555",
+      "stock": 5999,
+      "precio": 3.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2022/07/8DIP.png"
+    },
+    "circuito_integrado_cmos_695": {
+      "nombre": "Circuito Integrado CMOS Flip-Flop Tipo D, CD4076BE",
+      "stock": 10,
+      "precio": 9.0,
+      "img": "http://192.241.157.128/wp-content/uploads/2020/06/19049-4.jpg"
+    },
+    "circuito_integrado_74ls76": {
+      "nombre": "Circuito Integrado 74LS76 Flip-Flop JK con Preselección",
+      "stock": 19,
+      "precio": 15.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/16DIP-1.png"
+    },
+    "circuito_integrado_decodificador_697": {
+      "nombre": "Circuito Integrado Decodificador Demultiplexor Doble 2 Entradas, 4 Salidas 74LS156",
+      "stock": 13,
+      "precio": 17.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/11/74153A.png"
+    },
+    "circuito_integrado_selector": {
+      "nombre": "Circuito Integrado Selector y Multiplexor de Datos Dual de Cuatro a 1 Línea, 74LS153 TTL",
+      "stock": 21,
+      "precio": 8.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/11/74153A.png"
+    },
+    "circuito_integrado_dual_700": {
+      "nombre": "Circuito Integrado Dual J-K Flip Flop con Preset y Clear, 74LS112 TTL",
+      "stock": 40,
+      "precio": 10.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2021/11/74153A.png"
+    },
+    "ponchadora_para_rj45": {
+      "nombre": "Ponchadora para RJ45 con Conmutador CAT7 a CAT5 Integrado + 100 Conectores RJ45 CAT5E + Tester",
+      "stock": 4,
+      "precio": 599.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2024/08/KIT-PONCH-ACCS-BK.png"
+    },
+    "ponchadora_para_rj45_706": {
+      "nombre": "Ponchadora para RJ45 con Conmutador CAT7 a CAT5 Integrado",
+      "stock": 2,
+      "precio": 275.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2024/11/PONCH-CAT7.png"
+    },
+    "circuito_integrado_monolítico_707": {
+      "nombre": "Circuito Integrado Monolítico KA2206B",
+      "stock": 16,
+      "precio": 15.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2024/12/KA2206B.png"
+    }
+  },
+  "cables": {
+    "circuito_integrado_puente": {
+      "nombre": "Circuito Integrado Puente H, L298N",
+      "stock": 36,
+      "precio": 25.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/LM298N.png"
+    },
+    "ponchadora_para_rj45": {
+      "nombre": "Ponchadora para RJ45 + Pelacables + 10 Conectores RJ45 CAT6 de Paso, con Conmutador CAT7 a CAT5 Integrado",
+      "stock": 0,
+      "precio": 395.0,
+      "img": "https://oxdea.gt/wp-content/uploads/2020/06/CRIM-RJ45-ACCS.png"
+    }
+  }
+}
